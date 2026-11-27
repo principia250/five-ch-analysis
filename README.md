@@ -1,6 +1,7 @@
 # five-ch-analysis
 
 5ch のプログラマー板をローカルでスクレイプし、Sudachi で名詞を集計するプロジェクトです。
+[デモページ](https://principia250.github.io/five-ch-analysis/)
 
 ## セットアップ
 
