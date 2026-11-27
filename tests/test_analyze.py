@@ -1,0 +1,52 @@
+import json
+import sqlite3
+
+from five_ch_analysis.analyze import aggregate_words, extract_terms
+from five_ch_analysis.analyze import _build_tokenizer
+from five_ch_analysis.db import SCHEMA, get_or_create_word_id, init_db, upsert_post, upsert_thread
+from pathlib import Path
+
+FIXTURES = Path(__file__).parent / "fixtures"
+
+
+def test_extract_terms_once_per_surface():
+    tok = _build_tokenizer()
+    terms = extract_terms("生成AIを勉強するために生成AIを使う", tok)
+    assert "生成AI" in terms
+
+
+def test_aggregate_words_per_response_count():
+    conn = sqlite3.connect(":memory:")
+    conn.row_factory = sqlite3.Row
+    conn.executescript(SCHEMA)
+    init_db(conn)
+    upsert_thread(conn, "t1", "title")
+    samples = json.loads((FIXTURES / "posts_sample.json").read_text(encoding="utf-8"))
+    for row in samples:
+        upsert_post(
+            conn,
+            row["thread_id"],
+            row["res_no"],
+            row["posted_at"],
+            row["posted_date"],
+            row["body"],
+        )
+    conn.commit()
+    aggregate_words(conn)
+    wid = get_or_create_word_id(conn, "生成AI")
+    count = conn.execute(
+        "SELECT count FROM daily_word_counts WHERE word_id = ? AND posted_date = ?",
+        (wid, "2026-11-27"),
+    ).fetchone()["count"]
+    assert count == 1
+    wid2 = get_or_create_word_id(conn, "python")
+    count2 = conn.execute(
+        "SELECT count FROM daily_word_counts WHERE word_id = ? AND posted_date = ?",
+        (wid2, "2026-11-27"),
+    ).fetchone()["count"]
+    assert count2 == 1
+    count3 = conn.execute(
+        "SELECT count FROM daily_word_counts WHERE word_id = ? AND posted_date = ?",
+        (wid, "2026-11-28"),
+    ).fetchone()["count"]
+    assert count3 == 1

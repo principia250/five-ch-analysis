@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>5ch prog 板 - 名詞トレンド</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #1a1a1a; background: #f6f7f9; }
+    body { max-width: 960px; margin: 0 auto; padding: 1.5rem; }
+    h1 { font-size: 1.35rem; margin-bottom: 0.25rem; }
+  .meta { color: #555; font-size: 0.9rem; margin-bottom: 1.5rem; }
+    label { display: block; margin: 0.75rem 0 0.25rem; font-weight: 600; }
+    select { font-size: 1rem; padding: 0.35rem 0.5rem; }
+    canvas { background: #fff; border-radius: 8px; padding: 0.5rem; margin-top: 1rem; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; background: #fff; border-radius: 8px; overflow: hidden; }
+    th, td { padding: 0.5rem 0.75rem; text-align: left; border-bottom: 1px solid #e8e8e8; }
+    th { background: #eef1f5; }
+    .error { color: #b00020; }
+    .line-range { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin-top: 0.5rem; }
+    .line-range label { margin: 0; font-weight: 600; }
+    .line-range input[type="date"] { font-size: 1rem; padding: 0.35rem 0.5rem; }
+    .line-range .sep { color: #555; }
+    .line-metric { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; margin-top: 0.75rem; font-size: 0.95rem; }
+    .line-metric span { font-weight: 600; }
+    .line-metric label { margin: 0; font-weight: 400; display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+    .term-picker { position: relative; max-width: 28rem; margin-bottom: 0.25rem; }
+    .term-picker input[type="text"] {
+      width: 100%;
+      font-size: 1rem;
+      padding: 0.45rem 0.6rem;
+      box-sizing: border-box;
+      border: 1px solid #bbb;
+      border-radius: 6px;
+    }
+    .term-suggestions {
+      position: absolute;
+      z-index: 20;
+      left: 0;
+      right: 0;
+      max-height: 15rem;
+      overflow-y: auto;
+      margin: 0.2rem 0 0;
+      padding: 0.25rem 0;
+      list-style: none;
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+    .term-suggestions[hidden] { display: none; }
+    .term-suggestions li {
+      padding: 0.4rem 0.65rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .term-suggestions .term-count { color: #555; font-size: 0.88rem; flex-shrink: 0; }
+    .term-suggestions li:hover,
+    .term-suggestions li[aria-selected="true"] { background: #e8f0fe; }
+    .term-suggestions li.empty { color: #666; cursor: default; }
+    .term-suggestions li.empty:hover { background: transparent; }
+    .term-hint { font-size: 0.85rem; color: #666; margin: 0.25rem 0 0; }
+    .daily-table-actions { margin-top: 0.75rem; }
+    .btn-secondary {
+      font-size: 0.95rem;
+      padding: 0.4rem 0.75rem;
+      border: 1px solid #9ab;
+      border-radius: 6px;
+      background: #fff;
+      cursor: pointer;
+    }
+    .btn-secondary:hover { background: #f0f4f8; }
+    #termTable[hidden] { display: none; }
+    #appContent[hidden],
+    #dataSkeleton[hidden] { display: none; }
+    @keyframes skeleton-shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+    .skeleton-block {
+      border-radius: 6px;
+      background: linear-gradient(90deg, #e4e7eb 0%, #f0f2f5 45%, #e4e7eb 90%);
+      background-size: 200% 100%;
+      animation: skeleton-shimmer 1.4s ease-in-out infinite;
+    }
+    .skeleton-meta { height: 1rem; width: min(420px, 100%); margin-bottom: 1.5rem; }
+    .skeleton-label { height: 0.85rem; width: 7rem; margin: 0.75rem 0 0.35rem; }
+    .skeleton-control { height: 2.1rem; width: min(280px, 100%); }
+    .skeleton-chart { height: 200px; width: 100%; margin-top: 1rem; }
+    .skeleton-btn { height: 2.2rem; width: 11rem; margin-top: 0.75rem; }
+    .skeleton-section { margin-bottom: 0.5rem; }
+    .skeleton-row { display: flex; gap: 0.75rem; margin-top: 0.5rem; flex-wrap: wrap; }
+    .skeleton-date { height: 2.1rem; width: 9.5rem; }
+    .skeleton-metrics { height: 1.25rem; width: 20rem; max-width: 100%; margin-top: 0.75rem; }
+  </style>
+</head>
+<body>
+  <h1>5ch prog 板 - 名詞トレンド</h1>
+  <p class="meta" id="meta" hidden></p>
+
+  <div id="dataSkeleton" aria-busy="true" aria-label="データを読み込み中">
+    <div class="skeleton-block skeleton-meta" role="presentation"></div>
+    <div class="skeleton-section">
+      <div class="skeleton-block skeleton-label"></div>
+      <div class="skeleton-block skeleton-control"></div>
+      <div class="skeleton-block skeleton-chart"></div>
+      <div class="skeleton-block skeleton-btn"></div>
+    </div>
+    <div class="skeleton-section">
+      <div class="skeleton-block skeleton-label"></div>
+      <div class="skeleton-block skeleton-control"></div>
+      <div class="skeleton-row">
+        <div class="skeleton-block skeleton-date"></div>
+        <div class="skeleton-block skeleton-date"></div>
+      </div>
+      <div class="skeleton-block skeleton-metrics"></div>
+      <div class="skeleton-block skeleton-chart"></div>
+    </div>
+  </div>
+
+  <main id="appContent" hidden>
+  <label for="daySelect">ある日の頻出語</label>
+  <select id="daySelect"></select>
+  <canvas id="barChart" height="120"></canvas>
+  <div class="daily-table-actions">
+    <button type="button" class="btn-secondary" id="toggleTermTableBtn">すべての語を見る</button>
+  </div>
+  <table id="termTable" hidden><thead><tr><th>語</th><th>カウント</th></tr></thead><tbody></tbody></table>
+
+  <label for="termSearch">語の日次推移</label>
+  <div class="term-picker">
+    <input
+      type="search"
+      id="termSearch"
+      autocomplete="off"
+      spellcheck="false"
+      placeholder="語を検索して選択…"
+      aria-autocomplete="list"
+      aria-controls="termSuggestions"
+      aria-expanded="false"
+    />
+    <ul id="termSuggestions" class="term-suggestions" role="listbox" hidden></ul>
+  </div>
+  <p class="term-hint" id="termHint"></p>
+  <div class="line-range">
+    <label for="lineStart">期間</label>
+    <input type="date" id="lineStart" aria-label="開始日" />
+    <span class="sep">〜</span>
+    <input type="date" id="lineEnd" aria-label="終了日" />
+  </div>
+  <div class="line-metric" role="group" aria-label="折れ線の指標">
+    <span>指標</span>
+    <label><input type="radio" name="lineMetric" value="count" checked /> 出現数（レス）</label>
+    <label><input type="radio" name="lineMetric" value="rate" /> 出現率（その日のレスに対する割合）</label>
+  </div>
+  <canvas id="lineChart" height="120"></canvas>
+  </main>
+
+  <script>
+    const TOP_N = 20;
+
+    let data = null;
+    let postCountByDate = {};
+    /** @type {Record<string, Record<string, number>>} */
+    let termCountByDate = {};
+    let allTerms = [];
+    let selectedLineTerm = "";
+    const TERM_SUGGEST_LIMIT = 80;
+    let showFullTermTable = false;
+    let barChart = null;
+    let lineChart = null;
+
+    function setAppLoading(loading) {
+      document.getElementById("dataSkeleton").hidden = !loading;
+      document.getElementById("dataSkeleton").setAttribute("aria-busy", loading ? "true" : "false");
+      if (loading) {
+        document.getElementById("appContent").hidden = true;
+        document.getElementById("meta").hidden = true;
+      }
+    }
+
+    function showAppContent() {
+      document.getElementById("dataSkeleton").hidden = true;
+      document.getElementById("appContent").hidden = false;
+      document.getElementById("meta").hidden = false;
+    }
+
+    function formatDateOnly(isoOrDate) {
+      if (!isoOrDate) return "";
+      const s = String(isoOrDate);
+      return s.length >= 10 && s[4] === "-" ? s.slice(0, 10) : s;
+    }
+
+    function setMeta(payload) {
+      const el = document.getElementById("meta");
+      if (!payload.period.start) {
+        el.textContent = "データがありません。ローカルで five-ch run を実行してください。";
+        return;
+      }
+      const updated = formatDateOnly(payload.generated_at);
+      el.textContent = `期間: ${payload.period.start} 〜 ${payload.period.end} / 更新: ${updated}`;
+    }
+
+    function fillDaySelect(daily) {
+      const sel = document.getElementById("daySelect");
+      sel.innerHTML = "";
+      daily.forEach((d) => {
+        const opt = document.createElement("option");
+        opt.value = d.date;
+        opt.textContent = `${d.date}（レス ${d.post_count}）`;
+        sel.appendChild(opt);
+      });
+    }
+
+    function buildTermIndex(daily) {
+      termCountByDate = {};
+      const allTerms = new Set();
+      daily.forEach((day) => {
+        (day.terms || []).forEach((t) => {
+          allTerms.add(t.term);
+          if (!termCountByDate[t.term]) termCountByDate[t.term] = {};
+          termCountByDate[t.term][day.date] = t.count;
+        });
+      });
+      return [...allTerms].sort((a, b) => a.localeCompare(b, "ja"));
+    }
+
+    function sortTermsForPicker(terms) {
+      return [...terms].sort(
+        (a, b) =>
+          termCountInLineRange(b) - termCountInLineRange(a) || a.localeCompare(b, "ja"),
+      );
+    }
+
+    function filterTerms(query) {
+      const q = query.trim();
+      let hits;
+      if (!q) {
+        hits = allTerms;
+      } else {
+        const lower = q.toLowerCase();
+        hits = allTerms.filter((t) => t.includes(q) || t.toLowerCase().includes(lower));
+      }
+      return sortTermsForPicker(hits).slice(0, TERM_SUGGEST_LIMIT);
+    }
+
+    function hideTermSuggestions() {
+      const list = document.getElementById("termSuggestions");
+      list.hidden = true;
+      document.getElementById("termSearch").setAttribute("aria-expanded", "false");
+    }
+
+    function showTermSuggestions(matches) {
+      const list = document.getElementById("termSuggestions");
+      list.innerHTML = "";
+      if (!matches.length) {
+        const li = document.createElement("li");
+        li.className = "empty";
+        li.textContent = "一致する語がありません";
+        li.setAttribute("role", "presentation");
+        list.appendChild(li);
+      } else {
+        matches.forEach((term) => {
+          const li = document.createElement("li");
+          li.setAttribute("role", "option");
+          const label = document.createElement("span");
+          label.textContent = term;
+          const count = document.createElement("span");
+          count.className = "term-count";
+          const n = termCountInLineRange(term);
+          count.textContent = `${n.toLocaleString()} レス`;
+          li.append(label, count);
+          li.addEventListener("mousedown", (e) => e.preventDefault());
+          li.addEventListener("click", () => pickLineTerm(term));
+          list.appendChild(li);
+        });
+      }
+      list.hidden = false;
+      document.getElementById("termSearch").setAttribute("aria-expanded", "true");
+    }
+
+    function pickLineTerm(term) {
+      if (!termCountByDate[term]) return;
+      selectedLineTerm = term;
+      document.getElementById("termSearch").value = term;
+      hideTermSuggestions();
+      renderLine(term);
+    }
+
+    function resolveLineTermFromInput() {
+      const q = document.getElementById("termSearch").value.trim();
+      if (q && termCountByDate[q]) return q;
+      const matches = filterTerms(q);
+      return matches[0] || "";
+    }
+
+    function setupTermPicker(terms) {
+      allTerms = terms;
+      const input = document.getElementById("termSearch");
+      input.addEventListener("input", () => {
+        selectedLineTerm = "";
+        showTermSuggestions(filterTerms(input.value));
+      });
+      input.addEventListener("focus", () => showTermSuggestions(filterTerms(input.value)));
+      input.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          hideTermSuggestions();
+          return;
+        }
+        if (e.key === "Enter") {
+          e.preventDefault();
+          const term = resolveLineTermFromInput();
+          if (term) pickLineTerm(term);
+        }
+      });
+      input.addEventListener("blur", () => {
+        window.setTimeout(hideTermSuggestions, 150);
+      });
+      if (terms.length) {
+        const top = sortTermsForPicker(terms)[0];
+        pickLineTerm(top);
+      }
+    }
+
+    function renderTermTable(day) {
+      const table = document.getElementById("termTable");
+      const btn = document.getElementById("toggleTermTableBtn");
+      if (!showFullTermTable) {
+        table.hidden = true;
+        btn.textContent = "すべての語を見る";
+        btn.setAttribute("aria-expanded", "false");
+        return;
+      }
+      const terms = day.terms || [];
+      const tbody = document.querySelector("#termTable tbody");
+      tbody.innerHTML = "";
+      terms.forEach((t) => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `<td>${t.term}</td><td>${t.count}</td>`;
+        tbody.appendChild(tr);
+      });
+      table.hidden = false;
+      btn.textContent = `語一覧を閉じる（${terms.length.toLocaleString()} 語）`;
+      btn.setAttribute("aria-expanded", "true");
+    }
+
+    function renderBar(day) {
+      const terms = (day.terms || []).slice(0, TOP_N);
+      const labels = terms.map((t) => t.term);
+      const counts = terms.map((t) => t.count);
+      const ctx = document.getElementById("barChart");
+      if (barChart) barChart.destroy();
+      barChart = new Chart(ctx, {
+        type: "bar",
+        data: { labels, datasets: [{ label: "出現レス数", data: counts, backgroundColor: "#4e79a7" }] },
+        options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, ticks: { precision: 0 } } } },
+      });
+      renderTermTable(day);
+    }
+
+    function toggleTermTableForCurrentDay() {
+      const daySelect = document.getElementById("daySelect");
+      const day = data.daily.find((d) => d.date === daySelect.value);
+      if (!day) return;
+      showFullTermTable = !showFullTermTable;
+      renderTermTable(day);
+    }
+
+    function lineRange() {
+      const startEl = document.getElementById("lineStart");
+      const endEl = document.getElementById("lineEnd");
+      let start = startEl.value;
+      let end = endEl.value;
+      if (start && end && start > end) {
+        [start, end] = [end, start];
+        startEl.value = start;
+        endEl.value = end;
+      }
+      return { start, end };
+    }
+
+    function datesInLineRange(start, end) {
+      if (!start || !end) return [];
+      return data.daily.map((d) => d.date).filter((d) => d >= start && d <= end);
+    }
+
+    function termCountInLineRange(term) {
+      const { start, end } = lineRange();
+      const byDate = termCountByDate[term];
+      if (!byDate || !start || !end) return 0;
+      return datesInLineRange(start, end).reduce((sum, d) => sum + (byDate[d] ?? 0), 0);
+    }
+
+    function setupLinePeriod(period) {
+      const startEl = document.getElementById("lineStart");
+      const endEl = document.getElementById("lineEnd");
+      startEl.min = period.start;
+      startEl.max = period.end;
+      endEl.min = period.start;
+      endEl.max = period.end;
+      startEl.value = period.start;
+      endEl.value = period.end;
+    }
+
+    function lineMetricMode() {
+      const picked = document.querySelector('input[name="lineMetric"]:checked');
+      return picked ? picked.value : "count";
+    }
+
+    function renderLine(term) {
+      const { start, end } = lineRange();
+      const byDate = termCountByDate[term] || {};
+      const labels = datesInLineRange(start, end);
+      const rawCounts = labels.map((d) => byDate[d] ?? 0);
+      const mode = lineMetricMode();
+      const isRate = mode === "rate";
+      const values = isRate
+        ? labels.map((d, i) => {
+            const posts = postCountByDate[d] ?? 0;
+            return posts > 0 ? (rawCounts[i] / posts) * 100 : 0;
+          })
+        : rawCounts;
+      const datasetLabel = isRate ? `${term}（出現率 %）` : `${term}（出現数）`;
+      const ctx = document.getElementById("lineChart");
+      if (lineChart) lineChart.destroy();
+      lineChart = new Chart(ctx, {
+        type: "line",
+        data: { labels, datasets: [{ label: datasetLabel, data: values, borderColor: "#e15759", tension: 0.2 }] },
+        options: {
+          scales: {
+            y: {
+              beginAtZero: true,
+              suggestedMax: isRate ? 100 : undefined,
+              ticks: {
+                precision: isRate ? 1 : 0,
+                callback: isRate ? (v) => `${v}%` : undefined,
+              },
+              title: { display: true, text: isRate ? "出現率（%）" : "出現数（レス）" },
+            },
+          },
+          plugins: {
+            tooltip: {
+              callbacks: {
+                label(ctx) {
+                  const idx = ctx.dataIndex;
+                  const c = rawCounts[idx];
+                  const posts = postCountByDate[labels[idx]] ?? 0;
+                  const pct = posts > 0 ? ((c / posts) * 100).toFixed(1) : "0.0";
+                  if (isRate) {
+                    return `${term}: ${ctx.parsed.y.toFixed(1)}%（${c} / ${posts} レス）`;
+                  }
+                  return `${term}: ${c} レス（${pct}%）`;
+                },
+              },
+            },
+          },
+        },
+      });
+    }
+
+    function refreshLine() {
+      const term = selectedLineTerm || resolveLineTermFromInput();
+      if (term) renderLine(term);
+    }
+
+    function refreshLinePeriod() {
+      const input = document.getElementById("termSearch");
+      const list = document.getElementById("termSuggestions");
+      if (!list.hidden) {
+        showTermSuggestions(filterTerms(input.value));
+      }
+      refreshLine();
+    }
+
+    async function init() {
+      setAppLoading(true);
+      try {
+        const res = await fetch("data.json");
+        if (!res.ok) throw new Error(res.statusText);
+        data = await res.json();
+        postCountByDate = Object.fromEntries(data.daily.map((d) => [d.date, d.post_count]));
+        showAppContent();
+        setMeta(data);
+        if (!data.daily.length) return;
+        fillDaySelect(data.daily);
+        setupLinePeriod(data.period);
+        setupTermPicker(buildTermIndex(data.daily));
+        const daySelect = document.getElementById("daySelect");
+        const currentDay = data.daily.find((d) => d.date === daySelect.value) || data.daily[data.daily.length - 1];
+        renderBar(currentDay);
+        daySelect.addEventListener("change", () => {
+          const day = data.daily.find((d) => d.date === daySelect.value);
+          if (day) renderBar(day);
+        });
+        document.getElementById("toggleTermTableBtn").addEventListener("click", toggleTermTableForCurrentDay);
+        document.getElementById("lineStart").addEventListener("change", refreshLinePeriod);
+        document.getElementById("lineEnd").addEventListener("change", refreshLinePeriod);
+        document.querySelectorAll('input[name="lineMetric"]').forEach((el) => {
+          el.addEventListener("change", refreshLine);
+        });
+      } catch (e) {
+        document.getElementById("dataSkeleton").hidden = true;
+        document.getElementById("appContent").hidden = true;
+        const meta = document.getElementById("meta");
+        meta.hidden = false;
+        meta.innerHTML = `<span class="error">data.json を読めません: ${e.message}</span>`;
+      }
+    }
+    init();
+  </script>
+</body>
+</html>

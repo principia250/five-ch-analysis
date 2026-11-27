@@ -1,0 +1,23 @@
+[
+  {
+    "thread_id": "t1",
+    "res_no": 1,
+    "posted_at": "2026/11/27(金) 15:00:00.00",
+    "posted_date": "2026-11-27",
+    "body": "生成AIを勉強するために生成AIを使う"
+  },
+  {
+    "thread_id": "t1",
+    "res_no": 2,
+    "posted_at": "2026/11/27(金) 16:00:00.00",
+    "posted_date": "2026-11-27",
+    "body": "Pythonは楽しい"
+  },
+  {
+    "thread_id": "t1",
+    "res_no": 3,
+    "posted_at": "2026/11/28(土) 10:00:00.00",
+    "posted_date": "2026-11-28",
+    "body": "生成AI"
+  }
+]

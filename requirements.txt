@@ -1,0 +1,4 @@
+requests>=2.31.0,<3
+sudachipy>=0.6.8
+sudachidict-core>=20240109
+tzdata>=2024.1; sys_platform == 'win32'
