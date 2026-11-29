@@ -13,6 +13,25 @@ def test_extract_terms_once_per_surface():
     tok = _build_tokenizer()
     terms = extract_terms("生成AIを勉強するために生成AIを使う", tok)
     assert "生成AI" in terms
+    assert "ため" not in terms
+
+
+def test_extract_terms_excludes_fukushikanou_and_sahen_nouns():
+    tok = _build_tokenizer()
+    terms = extract_terms("すべての人のためにものをところどころに置く", tok)
+    assert "すべて" not in terms
+    assert "ため" not in terms
+    assert "もの" not in terms
+    assert "ところ" not in terms
+
+
+def test_extract_terms_keeps_general_nouns():
+    tok = _build_tokenizer()
+    terms = extract_terms("関数と変数のことはAPI", tok)
+    assert "こと" in terms
+    assert "関数" in terms
+    assert "変数" in terms
+    assert "api" in terms
 
 
 def test_aggregate_words_per_response_count():

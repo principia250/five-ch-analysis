@@ -18,6 +18,9 @@ NOUN_LIKE = {
     "名詞",
 }
 
+# Sudachi 統合品詞の三つ目（名詞・普通名詞・*）
+NOUN_DETAIL_EXCLUDED = frozenset({"副詞可能", "サ変可能"})
+
 MODE = tokenizer.Tokenizer.SplitMode.C
 
 
@@ -42,6 +45,8 @@ def extract_terms(text: str, tok: tokenizer.Tokenizer) -> set[str]:
         if pos[0] not in NOUN_LIKE:
             continue
         if pos[1] in ("数", "非自立", "代名詞"):
+            continue
+        if len(pos) > 2 and pos[2] in NOUN_DETAIL_EXCLUDED:
             continue
         surface = m.surface()
         if len(surface) < 2 and not surface.isascii():
