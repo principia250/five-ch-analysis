@@ -32,7 +32,8 @@ CI（GitHub Actions）は pytest のみ。本番 5ch には接続しません。
 |----------|------|
 | `config/user_dict.csv` | Sudachi ユーザー辞書（18 列 CSV、ヘッダーなし）。下記 `ubuild` で `user_dict.dic` を作ると `analyze` が読み込む |
 | `config/normalize_rules.tsv` | 表記ゆれの置換 |
-| `config/stop_terms.txt` | 集計から除外する語。`stop_terms.txt.sample` をコピーしてローカルで編集。 |
+| `config/stop_terms.txt` | 集計から除外する語（不適切ワード）。`stop_terms.txt.sample` をコピーしてローカル編集（gitignore） |
+| `config/stop_generic.txt` | 機能語・ノイズ名詞（`こと` など）。 |
 
 ユーザー辞書のビルド:
 

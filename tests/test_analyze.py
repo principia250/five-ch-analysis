@@ -34,6 +34,37 @@ def test_extract_terms_keeps_general_nouns():
     assert "api" in terms
 
 
+def test_aggregate_words_excludes_default_stop_generic(tmp_path, monkeypatch):
+    """repo の config/stop_generic.txt（こと 等）が analyze で効く。"""
+    monkeypatch.setattr(
+        "five_ch_analysis.stop_terms.load_stop_terms",
+        lambda path=None: frozenset(),
+    )
+    generic_path = tmp_path / "stop_generic.txt"
+    generic_path.write_text("こと\n", encoding="utf-8")
+    monkeypatch.setattr("five_ch_analysis.config.STOP_GENERIC_PATH", generic_path)
+    monkeypatch.setattr("five_ch_analysis.stop_generic.STOP_GENERIC_PATH", generic_path)
+
+    conn = sqlite3.connect(":memory:")
+    conn.row_factory = sqlite3.Row
+    conn.executescript(SCHEMA)
+    init_db(conn)
+    upsert_thread(conn, "t1", "title")
+    upsert_post(
+        conn,
+        "t1",
+        1,
+        "2026/11/27(金) 12:00:00.00",
+        "2026-11-27",
+        "APIのこと",
+    )
+    conn.commit()
+    aggregate_words(conn)
+    terms = {r["term"] for r in conn.execute("SELECT term FROM words").fetchall()}
+    assert "こと" not in terms
+    assert "api" in terms
+
+
 def test_aggregate_words_per_response_count():
     conn = sqlite3.connect(":memory:")
     conn.row_factory = sqlite3.Row

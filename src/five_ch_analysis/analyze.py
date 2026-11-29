@@ -12,6 +12,7 @@ from five_ch_analysis.db import (
     upsert_daily_word_count,
 )
 from five_ch_analysis.normalize import normalize_body, normalize_revision_hash, normalize_term
+from five_ch_analysis.stop_generic import generic_revision_hash, load_stop_generic
 from five_ch_analysis.stop_terms import load_stop_terms, stop_revision_hash
 
 NOUN_LIKE = {
@@ -59,20 +60,20 @@ def extract_terms(text: str, tok: tokenizer.Tokenizer) -> set[str]:
 
 def aggregate_words(conn: sqlite3.Connection) -> int:
     clear_word_aggregates(conn)
-    stop_terms = load_stop_terms()
+    excluded = load_stop_terms() | load_stop_generic()
     config_id = ensure_analysis_config(
         conn,
         sudachi_mode="C",
         dict_revision="sudachidict-core",
         normalize_revision=normalize_revision_hash(),
-        stop_revision=stop_revision_hash(),
+        stop_revision=f"{stop_revision_hash()}|{generic_revision_hash()}",
     )
     tok = _build_tokenizer()
     rows = conn.execute(
         "SELECT posted_date, body FROM posts ORDER BY posted_date, thread_id, res_no"
     ).fetchall()
     for row in rows:
-        terms = extract_terms(row["body"], tok) - stop_terms
+        terms = extract_terms(row["body"], tok) - excluded
         for term in terms:
             word_id = get_or_create_word_id(conn, term)
             upsert_daily_word_count(conn, word_id, row["posted_date"], 1)
