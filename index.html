@@ -213,6 +213,9 @@
         opt.textContent = `${d.date}（レス ${d.post_count}）`;
         sel.appendChild(opt);
       });
+      if (daily.length) {
+        sel.value = daily[daily.length - 1].date;
+      }
     }
 
     function buildTermIndex(daily) {
@@ -489,8 +492,8 @@
         setupLinePeriod(data.period);
         setupTermPicker(buildTermIndex(data.daily));
         const daySelect = document.getElementById("daySelect");
-        const currentDay = data.daily.find((d) => d.date === daySelect.value) || data.daily[data.daily.length - 1];
-        renderBar(currentDay);
+        const currentDay = data.daily.find((d) => d.date === daySelect.value);
+        if (currentDay) renderBar(currentDay);
         daySelect.addEventListener("change", () => {
           const day = data.daily.find((d) => d.date === daySelect.value);
           if (day) renderBar(day);
