@@ -45,7 +45,7 @@ def extract_terms(text: str, tok: tokenizer.Tokenizer) -> set[str]:
         pos = m.part_of_speech()
         if pos[0] not in NOUN_LIKE:
             continue
-        if pos[1] in ("数", "非自立", "代名詞"):
+        if pos[1] in ("数詞", "非自立", "代名詞"):
             continue
         if len(pos) > 2 and pos[2] in NOUN_DETAIL_EXCLUDED:
             continue

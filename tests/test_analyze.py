@@ -25,6 +25,15 @@ def test_extract_terms_excludes_fukushikanou_and_sahen_nouns():
     assert "ところ" not in terms
 
 
+def test_extract_terms_excludes_numeric_nouns():
+    tok = _build_tokenizer()
+    terms = extract_terms("2026年に10万円と100万と11", tok)
+    assert "2026" not in terms
+    assert "10万" not in terms
+    assert "100万" not in terms
+    assert "11" not in terms
+
+
 def test_extract_terms_keeps_general_nouns():
     tok = _build_tokenizer()
     terms = extract_terms("関数と変数のことはAPI", tok)
