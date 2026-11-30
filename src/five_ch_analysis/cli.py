@@ -18,6 +18,13 @@ def main(argv: list[str] | None = None) -> int:
 
     scrape_p = sub.add_parser("scrape", help="Fetch subback and threads into SQLite")
     scrape_p.add_argument("--days", type=int, default=1, help="Period length ending yesterday")
+    scrape_p.add_argument(
+        "--kako-initial-limit",
+        type=int,
+        default=None,
+        metavar="N",
+        help="初回のみ: 過去ログ一覧の上から N スレの本文を取得。省略時は全件（2 回目以降は無視）",
+    )
 
     sub.add_parser("analyze", help="Tokenize posts and rebuild word aggregates")
     sub.add_parser("export", help="Write data.json from SQLite")
@@ -27,13 +34,23 @@ def main(argv: list[str] | None = None) -> int:
     )
     run_p = sub.add_parser("run", help="scrape → analyze → export")
     run_p.add_argument("--days", type=int, default=1)
+    run_p.add_argument(
+        "--kako-initial-limit",
+        type=int,
+        default=None,
+        metavar="N",
+        help="初回のみ: 過去ログ一覧の上から N スレの本文を取得。省略時は全件（2 回目以降は無視）",
+    )
 
     args = parser.parse_args(argv)
     conn = connect()
     init_db(conn)
 
     if args.command == "scrape":
-        run_scrape(conn, args.days)
+        limit = args.kako_initial_limit
+        if limit is not None and limit < 1:
+            parser.error("--kako-initial-limit must be >= 1")
+        run_scrape(conn, args.days, kako_initial_limit=limit)
         print("scrape done")
     elif args.command == "analyze":
         print("analyze: tokenizing posts …", file=sys.stderr, flush=True)
@@ -46,7 +63,10 @@ def main(argv: list[str] | None = None) -> int:
         build_user_dict()
         return 0
     elif args.command == "run":
-        run_scrape(conn, args.days)
+        limit = args.kako_initial_limit
+        if limit is not None and limit < 1:
+            parser.error("--kako-initial-limit must be >= 1")
+        run_scrape(conn, args.days, kako_initial_limit=limit)
         print("analyze: tokenizing posts …", file=sys.stderr, flush=True)
         aggregate_words(conn)
         print("export: writing data.json …", file=sys.stderr, flush=True)

@@ -18,6 +18,19 @@ five-ch export            # 集計結果を JSON 出力
 five-ch run --days 7      # 上記を一括実行
 ```
 
+### 初回実行
+
+初回実行時は過去ログに格納されたスレッドを網羅的に取得します。処理件数が多くなる事を防ぐためデータ取得対象のスレッド数を`--kako-initial-limit`で制限します。
+
+```bash
+five-ch scrape --days 30 --kako-initial-limit 100
+```
+
+### 2回目以降実行
+
+二回目以降は過去ログのスレッドを最低限取得するので`--kako-initial-limit`を指定する必要はありません。
+
+
 ## テスト
 
 ```bash

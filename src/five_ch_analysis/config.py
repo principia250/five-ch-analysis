@@ -11,7 +11,11 @@ STOP_TERMS_PATH = CONFIG_DIR / "stop_terms.txt"
 STOP_GENERIC_PATH = CONFIG_DIR / "stop_generic.txt"
 
 SUBBACK_URL = "https://medaka.5ch.io/prog/subback.html"
+KAKO_URL = "https://medaka.5ch.io/prog/kako/kako0000.html"
+KAKO_SNAPSHOT_PATH = DATA_DIR / "kako_snapshot.json"
 THREAD_BASE_URL = "https://medaka.5ch.io/test/read.cgi/prog/{thread_id}"
+
+MAX_SAVED_RES_NO = 1000
 
 
 def thread_url(thread_id: str, suffix: str) -> str:

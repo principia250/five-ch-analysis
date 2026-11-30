@@ -1,6 +1,7 @@
 from datetime import date
 
 from five_ch_analysis.scrape_rules import (
+    filter_posts_for_save,
     is_fetch_sufficient,
     is_star_thread,
     latest_posted_at,
@@ -27,6 +28,19 @@ def test_is_fetch_sufficient():
         {"number": 3, "posted_at": "2026/11/27(金) 12:00:00.00"},
     ]
     assert is_fetch_sufficient(posts, period_start)
+
+
+def test_filter_posts_for_save_excludes_res_1001_and_period():
+    period_start = date(2026, 11, 27)
+    period_end = date(2026, 11, 27)
+    posts = [
+        {"number": 1000, "posted_at": "2026/11/27(金) 10:00:00.00"},
+        {"number": 1001, "posted_at": "2026/11/27(金) 10:00:00.00"},
+        {"number": 5, "posted_at": "2026/11/26(木) 10:00:00.00"},
+        {"number": 6, "posted_at": "2026/11/28(土) 10:00:00.00"},
+    ]
+    saved = filter_posts_for_save(posts, period_start, period_end)
+    assert [p["number"] for p in saved] == [1000]
 
 
 def test_latest_posted_at():

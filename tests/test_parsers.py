@@ -1,10 +1,20 @@
 from pathlib import Path
 
+from five_ch_analysis.parsers.kako import parse_kako
 from five_ch_analysis.parsers.subback import parse_subback
 from five_ch_analysis.parsers.thread import parse_thread
 from five_ch_analysis.scrape_rules import is_star_thread
 
 FIXTURES = Path(__file__).parent / "fixtures"
+
+
+def test_parse_kako_snippet():
+    html = (FIXTURES / "kako_snippet.html").read_text(encoding="utf-8")
+    threads = parse_kako(html)
+    assert len(threads) == 2
+    assert threads[0]["id"] == "1795270721"
+    assert threads[1]["order"] == 2
+    assert threads[0]["lines"] == 1002
 
 
 def test_parse_subback_snippet():
