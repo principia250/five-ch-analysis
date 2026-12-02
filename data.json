@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-02",
   "board": "prog",
   "period": {
     "start": "2026-09-01",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
   "analysis": {
-    "config_id": 1,
+    "config_id": 2,
     "dict_revision": "sudachidict-core"
   },
   "daily": [
@@ -223807,6 +223807,1840 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "post_count": 153,
+      "terms": [
+        {
+          "term": "ai",
+          "count": 10
+        },
+        {
+          "term": "時代",
+          "count": 9
+        },
+        {
+          "term": "会社",
+          "count": 7
+        },
+        {
+          "term": "botter",
+          "count": 5
+        },
+        {
+          "term": "普通",
+          "count": 5
+        },
+        {
+          "term": "競プロ",
+          "count": 5
+        },
+        {
+          "term": "ahc",
+          "count": 4
+        },
+        {
+          "term": "leetcode",
+          "count": 4
+        },
+        {
+          "term": "クオンツ",
+          "count": 4
+        },
+        {
+          "term": "スレ",
+          "count": 4
+        },
+        {
+          "term": "理論",
+          "count": 4
+        },
+        {
+          "term": "ses",
+          "count": 3
+        },
+        {
+          "term": "お金",
+          "count": 3
+        },
+        {
+          "term": "じい",
+          "count": 3
+        },
+        {
+          "term": "アスペ",
+          "count": 3
+        },
+        {
+          "term": "エンジニア",
+          "count": 3
+        },
+        {
+          "term": "キチガイ",
+          "count": 3
+        },
+        {
+          "term": "タスク",
+          "count": 3
+        },
+        {
+          "term": "上司",
+          "count": 3
+        },
+        {
+          "term": "中国人",
+          "count": 3
+        },
+        {
+          "term": "事件",
+          "count": 3
+        },
+        {
+          "term": "兄貴",
+          "count": 3
+        },
+        {
+          "term": "利益",
+          "count": 3
+        },
+        {
+          "term": "学童",
+          "count": 3
+        },
+        {
+          "term": "殺人",
+          "count": 3
+        },
+        {
+          "term": "現場",
+          "count": 3
+        },
+        {
+          "term": "知能",
+          "count": 3
+        },
+        {
+          "term": "能力",
+          "count": 3
+        },
+        {
+          "term": "見た目",
+          "count": 3
+        },
+        {
+          "term": "馬喰町駅",
+          "count": 3
+        },
+        {
+          "term": "bot",
+          "count": 2
+        },
+        {
+          "term": "fc",
+          "count": 2
+        },
+        {
+          "term": "gdp",
+          "count": 2
+        },
+        {
+          "term": "google",
+          "count": 2
+        },
+        {
+          "term": "jr",
+          "count": 2
+        },
+        {
+          "term": "やり方",
+          "count": 2
+        },
+        {
+          "term": "ギグー",
+          "count": 2
+        },
+        {
+          "term": "クリニック",
+          "count": 2
+        },
+        {
+          "term": "シンガポール",
+          "count": 2
+        },
+        {
+          "term": "ジャップ",
+          "count": 2
+        },
+        {
+          "term": "スカトロ",
+          "count": 2
+        },
+        {
+          "term": "ドメイン",
+          "count": 2
+        },
+        {
+          "term": "バカ",
+          "count": 2
+        },
+        {
+          "term": "パニック",
+          "count": 2
+        },
+        {
+          "term": "ホーム",
+          "count": 2
+        },
+        {
+          "term": "ランド",
+          "count": 2
+        },
+        {
+          "term": "世界",
+          "count": 2
+        },
+        {
+          "term": "世間",
+          "count": 2
+        },
+        {
+          "term": "中国",
+          "count": 2
+        },
+        {
+          "term": "久松",
+          "count": 2
+        },
+        {
+          "term": "人間",
+          "count": 2
+        },
+        {
+          "term": "人類",
+          "count": 2
+        },
+        {
+          "term": "例外",
+          "count": 2
+        },
+        {
+          "term": "共通",
+          "count": 2
+        },
+        {
+          "term": "博士課程",
+          "count": 2
+        },
+        {
+          "term": "取引所",
+          "count": 2
+        },
+        {
+          "term": "基盤",
+          "count": 2
+        },
+        {
+          "term": "大量",
+          "count": 2
+        },
+        {
+          "term": "女優",
+          "count": 2
+        },
+        {
+          "term": "女子大",
+          "count": 2
+        },
+        {
+          "term": "女性",
+          "count": 2
+        },
+        {
+          "term": "子供",
+          "count": 2
+        },
+        {
+          "term": "客先",
+          "count": 2
+        },
+        {
+          "term": "年収",
+          "count": 2
+        },
+        {
+          "term": "必要",
+          "count": 2
+        },
+        {
+          "term": "情報",
+          "count": 2
+        },
+        {
+          "term": "技術者",
+          "count": 2
+        },
+        {
+          "term": "日本",
+          "count": 2
+        },
+        {
+          "term": "日本語",
+          "count": 2
+        },
+        {
+          "term": "時間",
+          "count": 2
+        },
+        {
+          "term": "未遂",
+          "count": 2
+        },
+        {
+          "term": "株式会社",
+          "count": 2
+        },
+        {
+          "term": "母親",
+          "count": 2
+        },
+        {
+          "term": "男性",
+          "count": 2
+        },
+        {
+          "term": "知識",
+          "count": 2
+        },
+        {
+          "term": "精神的",
+          "count": 2
+        },
+        {
+          "term": "英語",
+          "count": 2
+        },
+        {
+          "term": "訳あり",
+          "count": 2
+        },
+        {
+          "term": "論文",
+          "count": 2
+        },
+        {
+          "term": "遺伝子",
+          "count": 2
+        },
+        {
+          "term": "aa",
+          "count": 1
+        },
+        {
+          "term": "api",
+          "count": 1
+        },
+        {
+          "term": "astra",
+          "count": 1
+        },
+        {
+          "term": "atc",
+          "count": 1
+        },
+        {
+          "term": "atcoder",
+          "count": 1
+        },
+        {
+          "term": "atcoderjobs",
+          "count": 1
+        },
+        {
+          "term": "av",
+          "count": 1
+        },
+        {
+          "term": "binance",
+          "count": 1
+        },
+        {
+          "term": "bokker",
+          "count": 1
+        },
+        {
+          "term": "cobol",
+          "count": 1
+        },
+        {
+          "term": "docs",
+          "count": 1
+        },
+        {
+          "term": "er",
+          "count": 1
+        },
+        {
+          "term": "fable",
+          "count": 1
+        },
+        {
+          "term": "future",
+          "count": 1
+        },
+        {
+          "term": "gpu",
+          "count": 1
+        },
+        {
+          "term": "kazu",
+          "count": 1
+        },
+        {
+          "term": "kcal",
+          "count": 1
+        },
+        {
+          "term": "kg",
+          "count": 1
+        },
+        {
+          "term": "language",
+          "count": 1
+        },
+        {
+          "term": "lean",
+          "count": 1
+        },
+        {
+          "term": "llm",
+          "count": 1
+        },
+        {
+          "term": "md",
+          "count": 1
+        },
+        {
+          "term": "open",
+          "count": 1
+        },
+        {
+          "term": "pascal",
+          "count": 1
+        },
+        {
+          "term": "pnl",
+          "count": 1
+        },
+        {
+          "term": "question",
+          "count": 1
+        },
+        {
+          "term": "topcoder",
+          "count": 1
+        },
+        {
+          "term": "work",
+          "count": 1
+        },
+        {
+          "term": "www",
+          "count": 1
+        },
+        {
+          "term": "あだ名",
+          "count": 1
+        },
+        {
+          "term": "えんや",
+          "count": 1
+        },
+        {
+          "term": "おにぎり",
+          "count": 1
+        },
+        {
+          "term": "かね",
+          "count": 1
+        },
+        {
+          "term": "からくり",
+          "count": 1
+        },
+        {
+          "term": "か月",
+          "count": 1
+        },
+        {
+          "term": "くちなし",
+          "count": 1
+        },
+        {
+          "term": "くろ",
+          "count": 1
+        },
+        {
+          "term": "けい",
+          "count": 1
+        },
+        {
+          "term": "さき",
+          "count": 1
+        },
+        {
+          "term": "しよう",
+          "count": 1
+        },
+        {
+          "term": "しろうと",
+          "count": 1
+        },
+        {
+          "term": "だめ",
+          "count": 1
+        },
+        {
+          "term": "だるま",
+          "count": 1
+        },
+        {
+          "term": "ちょう",
+          "count": 1
+        },
+        {
+          "term": "とおり",
+          "count": 1
+        },
+        {
+          "term": "とこ",
+          "count": 1
+        },
+        {
+          "term": "ぶっ通し",
+          "count": 1
+        },
+        {
+          "term": "むり",
+          "count": 1
+        },
+        {
+          "term": "もつ",
+          "count": 1
+        },
+        {
+          "term": "アイデア",
+          "count": 1
+        },
+        {
+          "term": "アイデンティティ",
+          "count": 1
+        },
+        {
+          "term": "アカウント",
+          "count": 1
+        },
+        {
+          "term": "アカン",
+          "count": 1
+        },
+        {
+          "term": "アニメ",
+          "count": 1
+        },
+        {
+          "term": "アホ",
+          "count": 1
+        },
+        {
+          "term": "アヤノ",
+          "count": 1
+        },
+        {
+          "term": "イコール",
+          "count": 1
+        },
+        {
+          "term": "イナゴ",
+          "count": 1
+        },
+        {
+          "term": "インコ",
+          "count": 1
+        },
+        {
+          "term": "インチ",
+          "count": 1
+        },
+        {
+          "term": "ウーマンコパック",
+          "count": 1
+        },
+        {
+          "term": "エッジ",
+          "count": 1
+        },
+        {
+          "term": "エッヂ",
+          "count": 1
+        },
+        {
+          "term": "エラーログ",
+          "count": 1
+        },
+        {
+          "term": "エリザベス女王",
+          "count": 1
+        },
+        {
+          "term": "オエ",
+          "count": 1
+        },
+        {
+          "term": "カスタム",
+          "count": 1
+        },
+        {
+          "term": "カネコ",
+          "count": 1
+        },
+        {
+          "term": "カメラ",
+          "count": 1
+        },
+        {
+          "term": "カロリー",
+          "count": 1
+        },
+        {
+          "term": "キモオタ",
+          "count": 1
+        },
+        {
+          "term": "キャンパス",
+          "count": 1
+        },
+        {
+          "term": "キーボード",
+          "count": 1
+        },
+        {
+          "term": "クオンツエアプ",
+          "count": 1
+        },
+        {
+          "term": "クソチョン",
+          "count": 1
+        },
+        {
+          "term": "クラスター",
+          "count": 1
+        },
+        {
+          "term": "クリア",
+          "count": 1
+        },
+        {
+          "term": "グラデーション",
+          "count": 1
+        },
+        {
+          "term": "ゲー",
+          "count": 1
+        },
+        {
+          "term": "ゲーム",
+          "count": 1
+        },
+        {
+          "term": "コイン",
+          "count": 1
+        },
+        {
+          "term": "コンパイラ",
+          "count": 1
+        },
+        {
+          "term": "コンビニ",
+          "count": 1
+        },
+        {
+          "term": "コード",
+          "count": 1
+        },
+        {
+          "term": "サイド",
+          "count": 1
+        },
+        {
+          "term": "ザル",
+          "count": 1
+        },
+        {
+          "term": "システム",
+          "count": 1
+        },
+        {
+          "term": "ジャンル",
+          "count": 1
+        },
+        {
+          "term": "スコア",
+          "count": 1
+        },
+        {
+          "term": "ストラクチャー",
+          "count": 1
+        },
+        {
+          "term": "ソフト",
+          "count": 1
+        },
+        {
+          "term": "タイトル",
+          "count": 1
+        },
+        {
+          "term": "タイプ",
+          "count": 1
+        },
+        {
+          "term": "タワー",
+          "count": 1
+        },
+        {
+          "term": "ダメ",
+          "count": 1
+        },
+        {
+          "term": "チー",
+          "count": 1
+        },
+        {
+          "term": "ツール",
+          "count": 1
+        },
+        {
+          "term": "テク",
+          "count": 1
+        },
+        {
+          "term": "テスタ",
+          "count": 1
+        },
+        {
+          "term": "トップ",
+          "count": 1
+        },
+        {
+          "term": "トポロジー",
+          "count": 1
+        },
+        {
+          "term": "トリッカル",
+          "count": 1
+        },
+        {
+          "term": "ニッチ",
+          "count": 1
+        },
+        {
+          "term": "ネカマ",
+          "count": 1
+        },
+        {
+          "term": "ハイエナ",
+          "count": 1
+        },
+        {
+          "term": "バグ",
+          "count": 1
+        },
+        {
+          "term": "パイプライン",
+          "count": 1
+        },
+        {
+          "term": "パワハラ",
+          "count": 1
+        },
+        {
+          "term": "ビジョン",
+          "count": 1
+        },
+        {
+          "term": "フルリモート",
+          "count": 1
+        },
+        {
+          "term": "フロッピー",
+          "count": 1
+        },
+        {
+          "term": "プログラマ",
+          "count": 1
+        },
+        {
+          "term": "プログラマー",
+          "count": 1
+        },
+        {
+          "term": "プロパ",
+          "count": 1
+        },
+        {
+          "term": "ページ",
+          "count": 1
+        },
+        {
+          "term": "ペース",
+          "count": 1
+        },
+        {
+          "term": "ホント",
+          "count": 1
+        },
+        {
+          "term": "ボッキヤー",
+          "count": 1
+        },
+        {
+          "term": "ボランティア",
+          "count": 1
+        },
+        {
+          "term": "マイクロ",
+          "count": 1
+        },
+        {
+          "term": "マチアプ",
+          "count": 1
+        },
+        {
+          "term": "マーケット",
+          "count": 1
+        },
+        {
+          "term": "メンタル",
+          "count": 1
+        },
+        {
+          "term": "ラインナップ",
+          "count": 1
+        },
+        {
+          "term": "ラッパー",
+          "count": 1
+        },
+        {
+          "term": "リアル",
+          "count": 1
+        },
+        {
+          "term": "リソース",
+          "count": 1
+        },
+        {
+          "term": "リーマン予想",
+          "count": 1
+        },
+        {
+          "term": "ループ",
+          "count": 1
+        },
+        {
+          "term": "ルール",
+          "count": 1
+        },
+        {
+          "term": "レート",
+          "count": 1
+        },
+        {
+          "term": "ロッカー",
+          "count": 1
+        },
+        {
+          "term": "ローカル",
+          "count": 1
+        },
+        {
+          "term": "ワロタ",
+          "count": 1
+        },
+        {
+          "term": "ヶ月",
+          "count": 1
+        },
+        {
+          "term": "一族郎党",
+          "count": 1
+        },
+        {
+          "term": "一次面接",
+          "count": 1
+        },
+        {
+          "term": "一種",
+          "count": 1
+        },
+        {
+          "term": "上海",
+          "count": 1
+        },
+        {
+          "term": "不安定",
+          "count": 1
+        },
+        {
+          "term": "世の中",
+          "count": 1
+        },
+        {
+          "term": "世界的",
+          "count": 1
+        },
+        {
+          "term": "中年",
+          "count": 1
+        },
+        {
+          "term": "中心",
+          "count": 1
+        },
+        {
+          "term": "予後",
+          "count": 1
+        },
+        {
+          "term": "京大",
+          "count": 1
+        },
+        {
+          "term": "人生",
+          "count": 1
+        },
+        {
+          "term": "他人",
+          "count": 1
+        },
+        {
+          "term": "他国",
+          "count": 1
+        },
+        {
+          "term": "付き合い",
+          "count": 1
+        },
+        {
+          "term": "仲間",
+          "count": 1
+        },
+        {
+          "term": "企業",
+          "count": 1
+        },
+        {
+          "term": "体重",
+          "count": 1
+        },
+        {
+          "term": "何人",
+          "count": 1
+        },
+        {
+          "term": "何度",
+          "count": 1
+        },
+        {
+          "term": "何気",
+          "count": 1
+        },
+        {
+          "term": "使い方",
+          "count": 1
+        },
+        {
+          "term": "価値",
+          "count": 1
+        },
+        {
+          "term": "修士",
+          "count": 1
+        },
+        {
+          "term": "候補",
+          "count": 1
+        },
+        {
+          "term": "偏頭痛",
+          "count": 1
+        },
+        {
+          "term": "健康",
+          "count": 1
+        },
+        {
+          "term": "偽装請負",
+          "count": 1
+        },
+        {
+          "term": "優位性",
+          "count": 1
+        },
+        {
+          "term": "兄弟",
+          "count": 1
+        },
+        {
+          "term": "先進国",
+          "count": 1
+        },
+        {
+          "term": "入院費",
+          "count": 1
+        },
+        {
+          "term": "全体",
+          "count": 1
+        },
+        {
+          "term": "全米",
+          "count": 1
+        },
+        {
+          "term": "共通点",
+          "count": 1
+        },
+        {
+          "term": "出だし",
+          "count": 1
+        },
+        {
+          "term": "創価",
+          "count": 1
+        },
+        {
+          "term": "効果",
+          "count": 1
+        },
+        {
+          "term": "動画",
+          "count": 1
+        },
+        {
+          "term": "勝ち",
+          "count": 1
+        },
+        {
+          "term": "医師",
+          "count": 1
+        },
+        {
+          "term": "医者",
+          "count": 1
+        },
+        {
+          "term": "千葉県四街道市",
+          "count": 1
+        },
+        {
+          "term": "午後休",
+          "count": 1
+        },
+        {
+          "term": "博士",
+          "count": 1
+        },
+        {
+          "term": "即座",
+          "count": 1
+        },
+        {
+          "term": "反日",
+          "count": 1
+        },
+        {
+          "term": "取り巻き",
+          "count": 1
+        },
+        {
+          "term": "各種",
+          "count": 1
+        },
+        {
+          "term": "同時",
+          "count": 1
+        },
+        {
+          "term": "問題",
+          "count": 1
+        },
+        {
+          "term": "善良",
+          "count": 1
+        },
+        {
+          "term": "図書館",
+          "count": 1
+        },
+        {
+          "term": "国内",
+          "count": 1
+        },
+        {
+          "term": "土台",
+          "count": 1
+        },
+        {
+          "term": "圭吾",
+          "count": 1
+        },
+        {
+          "term": "境界",
+          "count": 1
+        },
+        {
+          "term": "外国",
+          "count": 1
+        },
+        {
+          "term": "外資",
+          "count": 1
+        },
+        {
+          "term": "外資系",
+          "count": 1
+        },
+        {
+          "term": "大和",
+          "count": 1
+        },
+        {
+          "term": "大学生",
+          "count": 1
+        },
+        {
+          "term": "天才的",
+          "count": 1
+        },
+        {
+          "term": "女子",
+          "count": 1
+        },
+        {
+          "term": "孤独",
+          "count": 1
+        },
+        {
+          "term": "学校",
+          "count": 1
+        },
+        {
+          "term": "学歴",
+          "count": 1
+        },
+        {
+          "term": "安定",
+          "count": 1
+        },
+        {
+          "term": "定期的",
+          "count": 1
+        },
+        {
+          "term": "定理",
+          "count": 1
+        },
+        {
+          "term": "実家",
+          "count": 1
+        },
+        {
+          "term": "実用的",
+          "count": 1
+        },
+        {
+          "term": "家族",
+          "count": 1
+        },
+        {
+          "term": "容疑",
+          "count": 1
+        },
+        {
+          "term": "容疑者",
+          "count": 1
+        },
+        {
+          "term": "小学生",
+          "count": 1
+        },
+        {
+          "term": "小山田",
+          "count": 1
+        },
+        {
+          "term": "少女",
+          "count": 1
+        },
+        {
+          "term": "就活",
+          "count": 1
+        },
+        {
+          "term": "局所麻酔",
+          "count": 1
+        },
+        {
+          "term": "居酒屋",
+          "count": 1
+        },
+        {
+          "term": "工学",
+          "count": 1
+        },
+        {
+          "term": "年数",
+          "count": 1
+        },
+        {
+          "term": "年間",
+          "count": 1
+        },
+        {
+          "term": "引受",
+          "count": 1
+        },
+        {
+          "term": "弱者",
+          "count": 1
+        },
+        {
+          "term": "後期",
+          "count": 1
+        },
+        {
+          "term": "後進国",
+          "count": 1
+        },
+        {
+          "term": "心根",
+          "count": 1
+        },
+        {
+          "term": "心配",
+          "count": 1
+        },
+        {
+          "term": "性格",
+          "count": 1
+        },
+        {
+          "term": "悪魔",
+          "count": 1
+        },
+        {
+          "term": "悲報",
+          "count": 1
+        },
+        {
+          "term": "悲惨",
+          "count": 1
+        },
+        {
+          "term": "意思",
+          "count": 1
+        },
+        {
+          "term": "成果",
+          "count": 1
+        },
+        {
+          "term": "戦略",
+          "count": 1
+        },
+        {
+          "term": "扱い",
+          "count": 1
+        },
+        {
+          "term": "抑うつ",
+          "count": 1
+        },
+        {
+          "term": "抜け穴",
+          "count": 1
+        },
+        {
+          "term": "指値",
+          "count": 1
+        },
+        {
+          "term": "指揮命令",
+          "count": 1
+        },
+        {
+          "term": "指標",
+          "count": 1
+        },
+        {
+          "term": "支社",
+          "count": 1
+        },
+        {
+          "term": "数ヶ月",
+          "count": 1
+        },
+        {
+          "term": "数学",
+          "count": 1
+        },
+        {
+          "term": "数理",
+          "count": 1
+        },
+        {
+          "term": "旅行代金",
+          "count": 1
+        },
+        {
+          "term": "日本人",
+          "count": 1
+        },
+        {
+          "term": "昭和",
+          "count": 1
+        },
+        {
+          "term": "時点",
+          "count": 1
+        },
+        {
+          "term": "普遍的",
+          "count": 1
+        },
+        {
+          "term": "最強",
+          "count": 1
+        },
+        {
+          "term": "最後",
+          "count": 1
+        },
+        {
+          "term": "月次",
+          "count": 1
+        },
+        {
+          "term": "有益",
+          "count": 1
+        },
+        {
+          "term": "有能",
+          "count": 1
+        },
+        {
+          "term": "朔太郎",
+          "count": 1
+        },
+        {
+          "term": "未経験",
+          "count": 1
+        },
+        {
+          "term": "未経験者",
+          "count": 1
+        },
+        {
+          "term": "本人確認",
+          "count": 1
+        },
+        {
+          "term": "本番",
+          "count": 1
+        },
+        {
+          "term": "東京都中央区",
+          "count": 1
+        },
+        {
+          "term": "東京都台東区浅草橋",
+          "count": 1
+        },
+        {
+          "term": "東大",
+          "count": 1
+        },
+        {
+          "term": "格好",
+          "count": 1
+        },
+        {
+          "term": "案件",
+          "count": 1
+        },
+        {
+          "term": "椎名",
+          "count": 1
+        },
+        {
+          "term": "検証環境",
+          "count": 1
+        },
+        {
+          "term": "業界",
+          "count": 1
+        },
+        {
+          "term": "業者",
+          "count": 1
+        },
+        {
+          "term": "極端",
+          "count": 1
+        },
+        {
+          "term": "楽しみ",
+          "count": 1
+        },
+        {
+          "term": "機械",
+          "count": 1
+        },
+        {
+          "term": "正確",
+          "count": 1
+        },
+        {
+          "term": "正社員",
+          "count": 1
+        },
+        {
+          "term": "死人",
+          "count": 1
+        },
+        {
+          "term": "残りカス",
+          "count": 1
+        },
+        {
+          "term": "残忍",
+          "count": 1
+        },
+        {
+          "term": "殺意",
+          "count": 1
+        },
+        {
+          "term": "母国",
+          "count": 1
+        },
+        {
+          "term": "民族",
+          "count": 1
+        },
+        {
+          "term": "気分",
+          "count": 1
+        },
+        {
+          "term": "気持ち",
+          "count": 1
+        },
+        {
+          "term": "永久",
+          "count": 1
+        },
+        {
+          "term": "永遠",
+          "count": 1
+        },
+        {
+          "term": "法律",
+          "count": 1
+        },
+        {
+          "term": "派遣元",
+          "count": 1
+        },
+        {
+          "term": "派遣先",
+          "count": 1
+        },
+        {
+          "term": "流動性",
+          "count": 1
+        },
+        {
+          "term": "海外",
+          "count": 1
+        },
+        {
+          "term": "清潔感",
+          "count": 1
+        },
+        {
+          "term": "清貧",
+          "count": 1
+        },
+        {
+          "term": "満足",
+          "count": 1
+        },
+        {
+          "term": "無差別",
+          "count": 1
+        },
+        {
+          "term": "無敵",
+          "count": 1
+        },
+        {
+          "term": "無能",
+          "count": 1
+        },
+        {
+          "term": "無限大",
+          "count": 1
+        },
+        {
+          "term": "犯罪",
+          "count": 1
+        },
+        {
+          "term": "状態",
+          "count": 1
+        },
+        {
+          "term": "現状",
+          "count": 1
+        },
+        {
+          "term": "現行犯",
+          "count": 1
+        },
+        {
+          "term": "現象",
+          "count": 1
+        },
+        {
+          "term": "理一",
+          "count": 1
+        },
+        {
+          "term": "環境",
+          "count": 1
+        },
+        {
+          "term": "田中",
+          "count": 1
+        },
+        {
+          "term": "疑い",
+          "count": 1
+        },
+        {
+          "term": "発作",
+          "count": 1
+        },
+        {
+          "term": "皆殺し",
+          "count": 1
+        },
+        {
+          "term": "目的",
+          "count": 1
+        },
+        {
+          "term": "相手",
+          "count": 1
+        },
+        {
+          "term": "真っ先",
+          "count": 1
+        },
+        {
+          "term": "真実",
+          "count": 1
+        },
+        {
+          "term": "真理",
+          "count": 1
+        },
+        {
+          "term": "眼球",
+          "count": 1
+        },
+        {
+          "term": "知り合い",
+          "count": 1
+        },
+        {
+          "term": "知性",
+          "count": 1
+        },
+        {
+          "term": "知的障害者",
+          "count": 1
+        },
+        {
+          "term": "研究室",
+          "count": 1
+        },
+        {
+          "term": "社会的",
+          "count": 1
+        },
+        {
+          "term": "社屋",
+          "count": 1
+        },
+        {
+          "term": "社長",
+          "count": 1
+        },
+        {
+          "term": "空気",
+          "count": 1
+        },
+        {
+          "term": "立ち姿",
+          "count": 1
+        },
+        {
+          "term": "立場",
+          "count": 1
+        },
+        {
+          "term": "童貞",
+          "count": 1
+        },
+        {
+          "term": "簗瀬",
+          "count": 1
+        },
+        {
+          "term": "精度",
+          "count": 1
+        },
+        {
+          "term": "精神",
+          "count": 1
+        },
+        {
+          "term": "精神衛生",
+          "count": 1
+        },
+        {
+          "term": "純度",
+          "count": 1
+        },
+        {
+          "term": "素養",
+          "count": 1
+        },
+        {
+          "term": "終末",
+          "count": 1
+        },
+        {
+          "term": "経歴書",
+          "count": 1
+        },
+        {
+          "term": "経歴詐称",
+          "count": 1
+        },
+        {
+          "term": "給料",
+          "count": 1
+        },
+        {
+          "term": "続き",
+          "count": 1
+        },
+        {
+          "term": "総当たり",
+          "count": 1
+        },
+        {
+          "term": "習慣",
+          "count": 1
+        },
+        {
+          "term": "職場",
+          "count": 1
+        },
+        {
+          "term": "脳汁",
+          "count": 1
+        },
+        {
+          "term": "自己",
+          "count": 1
+        },
+        {
+          "term": "致命的",
+          "count": 1
+        },
+        {
+          "term": "芸能人",
+          "count": 1
+        },
+        {
+          "term": "苦手",
+          "count": 1
+        },
+        {
+          "term": "草稿",
+          "count": 1
+        },
+        {
+          "term": "萩原",
+          "count": 1
+        },
+        {
+          "term": "表情",
+          "count": 1
+        },
+        {
+          "term": "親子",
+          "count": 1
+        },
+        {
+          "term": "試行錯誤",
+          "count": 1
+        },
+        {
+          "term": "課程",
+          "count": 1
+        },
+        {
+          "term": "論理",
+          "count": 1
+        },
+        {
+          "term": "論理的思考",
+          "count": 1
+        },
+        {
+          "term": "警視",
+          "count": 1
+        },
+        {
+          "term": "象牙",
+          "count": 1
+        },
+        {
+          "term": "趣味",
+          "count": 1
+        },
+        {
+          "term": "趣旨",
+          "count": 1
+        },
+        {
+          "term": "足切り",
+          "count": 1
+        },
+        {
+          "term": "身分証",
+          "count": 1
+        },
+        {
+          "term": "迷惑",
+          "count": 1
+        },
+        {
+          "term": "退職代行",
+          "count": 1
+        },
+        {
+          "term": "通り",
+          "count": 1
+        },
+        {
+          "term": "連中",
+          "count": 1
+        },
+        {
+          "term": "過去問",
+          "count": 1
+        },
+        {
+          "term": "過多",
+          "count": 1
+        },
+        {
+          "term": "違法",
+          "count": 1
+        },
+        {
+          "term": "野郎",
+          "count": 1
+        },
+        {
+          "term": "金稼ぎ",
+          "count": 1
+        },
+        {
+          "term": "銀行",
+          "count": 1
+        },
+        {
+          "term": "限界",
+          "count": 1
+        },
+        {
+          "term": "隠れ蓑",
+          "count": 1
+        },
+        {
+          "term": "隣国",
+          "count": 1
+        },
+        {
+          "term": "雇用会社",
+          "count": 1
+        },
+        {
+          "term": "難度",
+          "count": 1
+        },
+        {
+          "term": "電車",
+          "count": 1
+        },
+        {
+          "term": "静脈",
+          "count": 1
+        },
+        {
+          "term": "靴磨き",
+          "count": 1
+        },
+        {
+          "term": "馬喰町",
+          "count": 1
+        },
+        {
+          "term": "馬鹿",
+          "count": 1
+        },
+        {
+          "term": "高速",
+          "count": 1
+        },
+        {
+          "term": "鬱病",
+          "count": 1
+        },
+        {
+          "term": "魅力",
+          "count": 1
+        }
+      ]
     }
   ],
   "term_series": {
@@ -224174,6 +226008,10 @@
       {
         "date": "2026-11-30",
         "count": 15
+      },
+      {
+        "date": "2026-12-01",
+        "count": 10
       }
     ],
     "不正": [
@@ -224874,6 +226712,10 @@
       {
         "date": "2026-11-30",
         "count": 4
+      },
+      {
+        "date": "2026-12-01",
+        "count": 1
       }
     ],
     "スレ": [
@@ -225224,6 +227066,10 @@
       {
         "date": "2026-11-30",
         "count": 11
+      },
+      {
+        "date": "2026-12-01",
+        "count": 4
       }
     ],
     "時間": [
@@ -225574,359 +227420,9 @@
       {
         "date": "2026-11-30",
         "count": 4
-      }
-    ],
-    "問題": [
-      {
-        "date": "2026-09-01",
-        "count": 2
-      },
-      {
-        "date": "2026-09-02",
-        "count": 6
-      },
-      {
-        "date": "2026-09-03",
-        "count": 1
-      },
-      {
-        "date": "2026-09-04",
-        "count": 9
-      },
-      {
-        "date": "2026-09-05",
-        "count": 7
-      },
-      {
-        "date": "2026-09-06",
-        "count": 6
-      },
-      {
-        "date": "2026-09-07",
-        "count": 11
-      },
-      {
-        "date": "2026-09-08",
-        "count": 7
-      },
-      {
-        "date": "2026-09-09",
-        "count": 22
-      },
-      {
-        "date": "2026-09-10",
-        "count": 6
-      },
-      {
-        "date": "2026-09-11",
-        "count": 12
-      },
-      {
-        "date": "2026-09-12",
-        "count": 10
-      },
-      {
-        "date": "2026-09-13",
-        "count": 6
-      },
-      {
-        "date": "2026-09-14",
-        "count": 6
-      },
-      {
-        "date": "2026-09-15",
-        "count": 1
-      },
-      {
-        "date": "2026-09-16",
-        "count": 2
-      },
-      {
-        "date": "2026-09-17",
-        "count": 1
-      },
-      {
-        "date": "2026-09-18",
-        "count": 1
-      },
-      {
-        "date": "2026-09-19",
-        "count": 3
-      },
-      {
-        "date": "2026-09-20",
-        "count": 4
-      },
-      {
-        "date": "2026-09-21",
-        "count": 6
-      },
-      {
-        "date": "2026-09-22",
-        "count": 8
-      },
-      {
-        "date": "2026-09-23",
-        "count": 4
-      },
-      {
-        "date": "2026-09-24",
-        "count": 6
-      },
-      {
-        "date": "2026-09-25",
-        "count": 2
-      },
-      {
-        "date": "2026-09-26",
-        "count": 3
-      },
-      {
-        "date": "2026-09-27",
-        "count": 4
-      },
-      {
-        "date": "2026-09-28",
-        "count": 2
-      },
-      {
-        "date": "2026-09-29",
-        "count": 2
-      },
-      {
-        "date": "2026-09-30",
-        "count": 1
-      },
-      {
-        "date": "2026-10-01",
-        "count": 2
-      },
-      {
-        "date": "2026-10-02",
-        "count": 4
-      },
-      {
-        "date": "2026-10-03",
-        "count": 5
-      },
-      {
-        "date": "2026-10-04",
-        "count": 2
-      },
-      {
-        "date": "2026-10-05",
-        "count": 2
-      },
-      {
-        "date": "2026-10-06",
-        "count": 2
-      },
-      {
-        "date": "2026-10-07",
-        "count": 11
-      },
-      {
-        "date": "2026-10-08",
-        "count": 7
-      },
-      {
-        "date": "2026-10-09",
-        "count": 4
-      },
-      {
-        "date": "2026-10-10",
-        "count": 6
-      },
-      {
-        "date": "2026-10-12",
-        "count": 3
-      },
-      {
-        "date": "2026-10-13",
-        "count": 2
-      },
-      {
-        "date": "2026-10-14",
-        "count": 6
-      },
-      {
-        "date": "2026-10-15",
-        "count": 3
-      },
-      {
-        "date": "2026-10-16",
-        "count": 6
-      },
-      {
-        "date": "2026-10-17",
-        "count": 3
-      },
-      {
-        "date": "2026-10-18",
-        "count": 4
-      },
-      {
-        "date": "2026-10-19",
-        "count": 2
-      },
-      {
-        "date": "2026-10-20",
-        "count": 2
-      },
-      {
-        "date": "2026-10-21",
-        "count": 6
-      },
-      {
-        "date": "2026-10-22",
-        "count": 5
-      },
-      {
-        "date": "2026-10-23",
-        "count": 1
-      },
-      {
-        "date": "2026-10-24",
-        "count": 5
-      },
-      {
-        "date": "2026-10-25",
-        "count": 3
-      },
-      {
-        "date": "2026-10-26",
-        "count": 3
-      },
-      {
-        "date": "2026-10-27",
-        "count": 4
-      },
-      {
-        "date": "2026-10-28",
-        "count": 3
-      },
-      {
-        "date": "2026-10-29",
-        "count": 1
-      },
-      {
-        "date": "2026-10-30",
-        "count": 1
-      },
-      {
-        "date": "2026-10-31",
-        "count": 2
-      },
-      {
-        "date": "2026-11-01",
-        "count": 3
-      },
-      {
-        "date": "2026-11-02",
-        "count": 5
-      },
-      {
-        "date": "2026-11-03",
-        "count": 1
-      },
-      {
-        "date": "2026-11-04",
-        "count": 2
-      },
-      {
-        "date": "2026-11-07",
-        "count": 4
-      },
-      {
-        "date": "2026-11-08",
-        "count": 1
-      },
-      {
-        "date": "2026-11-09",
-        "count": 3
-      },
-      {
-        "date": "2026-11-10",
-        "count": 7
-      },
-      {
-        "date": "2026-11-11",
-        "count": 3
-      },
-      {
-        "date": "2026-11-12",
-        "count": 6
-      },
-      {
-        "date": "2026-11-13",
-        "count": 1
-      },
-      {
-        "date": "2026-11-14",
-        "count": 3
-      },
-      {
-        "date": "2026-11-15",
-        "count": 3
-      },
-      {
-        "date": "2026-11-16",
-        "count": 3
-      },
-      {
-        "date": "2026-11-17",
-        "count": 4
-      },
-      {
-        "date": "2026-11-18",
-        "count": 2
-      },
-      {
-        "date": "2026-11-19",
-        "count": 2
-      },
-      {
-        "date": "2026-11-20",
-        "count": 5
-      },
-      {
-        "date": "2026-11-21",
-        "count": 16
-      },
-      {
-        "date": "2026-11-22",
-        "count": 1
-      },
-      {
-        "date": "2026-11-23",
-        "count": 5
-      },
-      {
-        "date": "2026-11-24",
-        "count": 3
-      },
-      {
-        "date": "2026-11-25",
-        "count": 3
-      },
-      {
-        "date": "2026-11-26",
-        "count": 3
-      },
-      {
-        "date": "2026-11-27",
-        "count": 4
-      },
-      {
-        "date": "2026-11-28",
-        "count": 5
-      },
-      {
-        "date": "2026-11-29",
-        "count": 3
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "count": 2
       }
     ],
@@ -226286,6 +227782,368 @@
       {
         "date": "2026-11-30",
         "count": 4
+      },
+      {
+        "date": "2026-12-01",
+        "count": 5
+      }
+    ],
+    "問題": [
+      {
+        "date": "2026-09-01",
+        "count": 2
+      },
+      {
+        "date": "2026-09-02",
+        "count": 6
+      },
+      {
+        "date": "2026-09-03",
+        "count": 1
+      },
+      {
+        "date": "2026-09-04",
+        "count": 9
+      },
+      {
+        "date": "2026-09-05",
+        "count": 7
+      },
+      {
+        "date": "2026-09-06",
+        "count": 6
+      },
+      {
+        "date": "2026-09-07",
+        "count": 11
+      },
+      {
+        "date": "2026-09-08",
+        "count": 7
+      },
+      {
+        "date": "2026-09-09",
+        "count": 22
+      },
+      {
+        "date": "2026-09-10",
+        "count": 6
+      },
+      {
+        "date": "2026-09-11",
+        "count": 12
+      },
+      {
+        "date": "2026-09-12",
+        "count": 10
+      },
+      {
+        "date": "2026-09-13",
+        "count": 6
+      },
+      {
+        "date": "2026-09-14",
+        "count": 6
+      },
+      {
+        "date": "2026-09-15",
+        "count": 1
+      },
+      {
+        "date": "2026-09-16",
+        "count": 2
+      },
+      {
+        "date": "2026-09-17",
+        "count": 1
+      },
+      {
+        "date": "2026-09-18",
+        "count": 1
+      },
+      {
+        "date": "2026-09-19",
+        "count": 3
+      },
+      {
+        "date": "2026-09-20",
+        "count": 4
+      },
+      {
+        "date": "2026-09-21",
+        "count": 6
+      },
+      {
+        "date": "2026-09-22",
+        "count": 8
+      },
+      {
+        "date": "2026-09-23",
+        "count": 4
+      },
+      {
+        "date": "2026-09-24",
+        "count": 6
+      },
+      {
+        "date": "2026-09-25",
+        "count": 2
+      },
+      {
+        "date": "2026-09-26",
+        "count": 3
+      },
+      {
+        "date": "2026-09-27",
+        "count": 4
+      },
+      {
+        "date": "2026-09-28",
+        "count": 2
+      },
+      {
+        "date": "2026-09-29",
+        "count": 2
+      },
+      {
+        "date": "2026-09-30",
+        "count": 1
+      },
+      {
+        "date": "2026-10-01",
+        "count": 2
+      },
+      {
+        "date": "2026-10-02",
+        "count": 4
+      },
+      {
+        "date": "2026-10-03",
+        "count": 5
+      },
+      {
+        "date": "2026-10-04",
+        "count": 2
+      },
+      {
+        "date": "2026-10-05",
+        "count": 2
+      },
+      {
+        "date": "2026-10-06",
+        "count": 2
+      },
+      {
+        "date": "2026-10-07",
+        "count": 11
+      },
+      {
+        "date": "2026-10-08",
+        "count": 7
+      },
+      {
+        "date": "2026-10-09",
+        "count": 4
+      },
+      {
+        "date": "2026-10-10",
+        "count": 6
+      },
+      {
+        "date": "2026-10-12",
+        "count": 3
+      },
+      {
+        "date": "2026-10-13",
+        "count": 2
+      },
+      {
+        "date": "2026-10-14",
+        "count": 6
+      },
+      {
+        "date": "2026-10-15",
+        "count": 3
+      },
+      {
+        "date": "2026-10-16",
+        "count": 6
+      },
+      {
+        "date": "2026-10-17",
+        "count": 3
+      },
+      {
+        "date": "2026-10-18",
+        "count": 4
+      },
+      {
+        "date": "2026-10-19",
+        "count": 2
+      },
+      {
+        "date": "2026-10-20",
+        "count": 2
+      },
+      {
+        "date": "2026-10-21",
+        "count": 6
+      },
+      {
+        "date": "2026-10-22",
+        "count": 5
+      },
+      {
+        "date": "2026-10-23",
+        "count": 1
+      },
+      {
+        "date": "2026-10-24",
+        "count": 5
+      },
+      {
+        "date": "2026-10-25",
+        "count": 3
+      },
+      {
+        "date": "2026-10-26",
+        "count": 3
+      },
+      {
+        "date": "2026-10-27",
+        "count": 4
+      },
+      {
+        "date": "2026-10-28",
+        "count": 3
+      },
+      {
+        "date": "2026-10-29",
+        "count": 1
+      },
+      {
+        "date": "2026-10-30",
+        "count": 1
+      },
+      {
+        "date": "2026-10-31",
+        "count": 2
+      },
+      {
+        "date": "2026-11-01",
+        "count": 3
+      },
+      {
+        "date": "2026-11-02",
+        "count": 5
+      },
+      {
+        "date": "2026-11-03",
+        "count": 1
+      },
+      {
+        "date": "2026-11-04",
+        "count": 2
+      },
+      {
+        "date": "2026-11-07",
+        "count": 4
+      },
+      {
+        "date": "2026-11-08",
+        "count": 1
+      },
+      {
+        "date": "2026-11-09",
+        "count": 3
+      },
+      {
+        "date": "2026-11-10",
+        "count": 7
+      },
+      {
+        "date": "2026-11-11",
+        "count": 3
+      },
+      {
+        "date": "2026-11-12",
+        "count": 6
+      },
+      {
+        "date": "2026-11-13",
+        "count": 1
+      },
+      {
+        "date": "2026-11-14",
+        "count": 3
+      },
+      {
+        "date": "2026-11-15",
+        "count": 3
+      },
+      {
+        "date": "2026-11-16",
+        "count": 3
+      },
+      {
+        "date": "2026-11-17",
+        "count": 4
+      },
+      {
+        "date": "2026-11-18",
+        "count": 2
+      },
+      {
+        "date": "2026-11-19",
+        "count": 2
+      },
+      {
+        "date": "2026-11-20",
+        "count": 5
+      },
+      {
+        "date": "2026-11-21",
+        "count": 16
+      },
+      {
+        "date": "2026-11-22",
+        "count": 1
+      },
+      {
+        "date": "2026-11-23",
+        "count": 5
+      },
+      {
+        "date": "2026-11-24",
+        "count": 3
+      },
+      {
+        "date": "2026-11-25",
+        "count": 3
+      },
+      {
+        "date": "2026-11-26",
+        "count": 3
+      },
+      {
+        "date": "2026-11-27",
+        "count": 4
+      },
+      {
+        "date": "2026-11-28",
+        "count": 5
+      },
+      {
+        "date": "2026-11-29",
+        "count": 3
+      },
+      {
+        "date": "2026-11-30",
+        "count": 2
+      },
+      {
+        "date": "2026-12-01",
+        "count": 1
       }
     ],
     "会社": [
@@ -226612,6 +228470,10 @@
       {
         "date": "2026-11-30",
         "count": 16
+      },
+      {
+        "date": "2026-12-01",
+        "count": 7
       }
     ],
     "人間": [
@@ -226950,6 +228812,10 @@
       {
         "date": "2026-11-30",
         "count": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 2
       }
     ],
     "日本": [
@@ -227296,6 +229162,10 @@
       {
         "date": "2026-11-30",
         "count": 2
+      },
+      {
+        "date": "2026-12-01",
+        "count": 2
       }
     ],
     "ses": [
@@ -227618,324 +229488,10 @@
       {
         "date": "2026-11-30",
         "count": 8
-      }
-    ],
-    "er": [
-      {
-        "date": "2026-09-01",
-        "count": 4
       },
       {
-        "date": "2026-09-02",
-        "count": 6
-      },
-      {
-        "date": "2026-09-03",
+        "date": "2026-12-01",
         "count": 3
-      },
-      {
-        "date": "2026-09-04",
-        "count": 4
-      },
-      {
-        "date": "2026-09-05",
-        "count": 4
-      },
-      {
-        "date": "2026-09-06",
-        "count": 6
-      },
-      {
-        "date": "2026-09-07",
-        "count": 3
-      },
-      {
-        "date": "2026-09-08",
-        "count": 1
-      },
-      {
-        "date": "2026-09-09",
-        "count": 9
-      },
-      {
-        "date": "2026-09-10",
-        "count": 7
-      },
-      {
-        "date": "2026-09-11",
-        "count": 2
-      },
-      {
-        "date": "2026-09-12",
-        "count": 5
-      },
-      {
-        "date": "2026-09-13",
-        "count": 10
-      },
-      {
-        "date": "2026-09-14",
-        "count": 6
-      },
-      {
-        "date": "2026-09-16",
-        "count": 1
-      },
-      {
-        "date": "2026-09-17",
-        "count": 4
-      },
-      {
-        "date": "2026-09-18",
-        "count": 5
-      },
-      {
-        "date": "2026-09-19",
-        "count": 8
-      },
-      {
-        "date": "2026-09-20",
-        "count": 9
-      },
-      {
-        "date": "2026-09-21",
-        "count": 2
-      },
-      {
-        "date": "2026-09-22",
-        "count": 1
-      },
-      {
-        "date": "2026-09-23",
-        "count": 1
-      },
-      {
-        "date": "2026-09-24",
-        "count": 3
-      },
-      {
-        "date": "2026-09-25",
-        "count": 3
-      },
-      {
-        "date": "2026-09-26",
-        "count": 1
-      },
-      {
-        "date": "2026-09-28",
-        "count": 11
-      },
-      {
-        "date": "2026-09-29",
-        "count": 3
-      },
-      {
-        "date": "2026-09-30",
-        "count": 2
-      },
-      {
-        "date": "2026-10-03",
-        "count": 4
-      },
-      {
-        "date": "2026-10-05",
-        "count": 1
-      },
-      {
-        "date": "2026-10-06",
-        "count": 2
-      },
-      {
-        "date": "2026-10-07",
-        "count": 1
-      },
-      {
-        "date": "2026-10-08",
-        "count": 1
-      },
-      {
-        "date": "2026-10-09",
-        "count": 5
-      },
-      {
-        "date": "2026-10-10",
-        "count": 4
-      },
-      {
-        "date": "2026-10-11",
-        "count": 1
-      },
-      {
-        "date": "2026-10-12",
-        "count": 2
-      },
-      {
-        "date": "2026-10-13",
-        "count": 1
-      },
-      {
-        "date": "2026-10-14",
-        "count": 4
-      },
-      {
-        "date": "2026-10-15",
-        "count": 3
-      },
-      {
-        "date": "2026-10-16",
-        "count": 2
-      },
-      {
-        "date": "2026-10-19",
-        "count": 3
-      },
-      {
-        "date": "2026-10-20",
-        "count": 7
-      },
-      {
-        "date": "2026-10-21",
-        "count": 10
-      },
-      {
-        "date": "2026-10-22",
-        "count": 2
-      },
-      {
-        "date": "2026-10-23",
-        "count": 2
-      },
-      {
-        "date": "2026-10-24",
-        "count": 1
-      },
-      {
-        "date": "2026-10-25",
-        "count": 2
-      },
-      {
-        "date": "2026-10-26",
-        "count": 3
-      },
-      {
-        "date": "2026-10-28",
-        "count": 3
-      },
-      {
-        "date": "2026-10-29",
-        "count": 1
-      },
-      {
-        "date": "2026-10-30",
-        "count": 1
-      },
-      {
-        "date": "2026-10-31",
-        "count": 1
-      },
-      {
-        "date": "2026-11-02",
-        "count": 4
-      },
-      {
-        "date": "2026-11-03",
-        "count": 2
-      },
-      {
-        "date": "2026-11-04",
-        "count": 1
-      },
-      {
-        "date": "2026-11-05",
-        "count": 3
-      },
-      {
-        "date": "2026-11-07",
-        "count": 1
-      },
-      {
-        "date": "2026-11-08",
-        "count": 4
-      },
-      {
-        "date": "2026-11-09",
-        "count": 1
-      },
-      {
-        "date": "2026-11-10",
-        "count": 5
-      },
-      {
-        "date": "2026-11-11",
-        "count": 10
-      },
-      {
-        "date": "2026-11-12",
-        "count": 1
-      },
-      {
-        "date": "2026-11-13",
-        "count": 1
-      },
-      {
-        "date": "2026-11-14",
-        "count": 1
-      },
-      {
-        "date": "2026-11-15",
-        "count": 5
-      },
-      {
-        "date": "2026-11-17",
-        "count": 3
-      },
-      {
-        "date": "2026-11-19",
-        "count": 1
-      },
-      {
-        "date": "2026-11-20",
-        "count": 4
-      },
-      {
-        "date": "2026-11-21",
-        "count": 2
-      },
-      {
-        "date": "2026-11-22",
-        "count": 3
-      },
-      {
-        "date": "2026-11-23",
-        "count": 2
-      },
-      {
-        "date": "2026-11-24",
-        "count": 7
-      },
-      {
-        "date": "2026-11-25",
-        "count": 8
-      },
-      {
-        "date": "2026-11-26",
-        "count": 5
-      },
-      {
-        "date": "2026-11-27",
-        "count": 1
-      },
-      {
-        "date": "2026-11-28",
-        "count": 2
-      },
-      {
-        "date": "2026-11-29",
-        "count": 9
-      },
-      {
-        "date": "2026-11-30",
-        "count": 5
       }
     ],
     "普通": [
@@ -228274,300 +229830,10 @@
       {
         "date": "2026-11-30",
         "count": 4
-      }
-    ],
-    "社長": [
-      {
-        "date": "2026-09-02",
-        "count": 7
       },
       {
-        "date": "2026-09-04",
-        "count": 1
-      },
-      {
-        "date": "2026-09-06",
-        "count": 3
-      },
-      {
-        "date": "2026-09-07",
-        "count": 4
-      },
-      {
-        "date": "2026-09-08",
-        "count": 4
-      },
-      {
-        "date": "2026-09-09",
+        "date": "2026-12-01",
         "count": 5
-      },
-      {
-        "date": "2026-09-12",
-        "count": 1
-      },
-      {
-        "date": "2026-09-13",
-        "count": 1
-      },
-      {
-        "date": "2026-09-14",
-        "count": 5
-      },
-      {
-        "date": "2026-09-15",
-        "count": 4
-      },
-      {
-        "date": "2026-09-16",
-        "count": 4
-      },
-      {
-        "date": "2026-09-17",
-        "count": 7
-      },
-      {
-        "date": "2026-09-18",
-        "count": 4
-      },
-      {
-        "date": "2026-09-19",
-        "count": 2
-      },
-      {
-        "date": "2026-09-20",
-        "count": 3
-      },
-      {
-        "date": "2026-09-21",
-        "count": 2
-      },
-      {
-        "date": "2026-09-22",
-        "count": 3
-      },
-      {
-        "date": "2026-09-24",
-        "count": 3
-      },
-      {
-        "date": "2026-09-25",
-        "count": 1
-      },
-      {
-        "date": "2026-09-27",
-        "count": 1
-      },
-      {
-        "date": "2026-09-28",
-        "count": 13
-      },
-      {
-        "date": "2026-09-29",
-        "count": 7
-      },
-      {
-        "date": "2026-09-30",
-        "count": 1
-      },
-      {
-        "date": "2026-10-02",
-        "count": 6
-      },
-      {
-        "date": "2026-10-03",
-        "count": 2
-      },
-      {
-        "date": "2026-10-04",
-        "count": 2
-      },
-      {
-        "date": "2026-10-05",
-        "count": 1
-      },
-      {
-        "date": "2026-10-06",
-        "count": 2
-      },
-      {
-        "date": "2026-10-07",
-        "count": 2
-      },
-      {
-        "date": "2026-10-08",
-        "count": 2
-      },
-      {
-        "date": "2026-10-09",
-        "count": 3
-      },
-      {
-        "date": "2026-10-10",
-        "count": 3
-      },
-      {
-        "date": "2026-10-12",
-        "count": 6
-      },
-      {
-        "date": "2026-10-13",
-        "count": 14
-      },
-      {
-        "date": "2026-10-14",
-        "count": 15
-      },
-      {
-        "date": "2026-10-15",
-        "count": 3
-      },
-      {
-        "date": "2026-10-16",
-        "count": 1
-      },
-      {
-        "date": "2026-10-17",
-        "count": 2
-      },
-      {
-        "date": "2026-10-18",
-        "count": 1
-      },
-      {
-        "date": "2026-10-20",
-        "count": 3
-      },
-      {
-        "date": "2026-10-21",
-        "count": 10
-      },
-      {
-        "date": "2026-10-22",
-        "count": 3
-      },
-      {
-        "date": "2026-10-24",
-        "count": 5
-      },
-      {
-        "date": "2026-10-25",
-        "count": 2
-      },
-      {
-        "date": "2026-10-26",
-        "count": 2
-      },
-      {
-        "date": "2026-10-27",
-        "count": 8
-      },
-      {
-        "date": "2026-10-28",
-        "count": 6
-      },
-      {
-        "date": "2026-10-29",
-        "count": 6
-      },
-      {
-        "date": "2026-10-30",
-        "count": 3
-      },
-      {
-        "date": "2026-10-31",
-        "count": 1
-      },
-      {
-        "date": "2026-11-01",
-        "count": 6
-      },
-      {
-        "date": "2026-11-02",
-        "count": 7
-      },
-      {
-        "date": "2026-11-03",
-        "count": 2
-      },
-      {
-        "date": "2026-11-04",
-        "count": 3
-      },
-      {
-        "date": "2026-11-06",
-        "count": 3
-      },
-      {
-        "date": "2026-11-07",
-        "count": 1
-      },
-      {
-        "date": "2026-11-08",
-        "count": 2
-      },
-      {
-        "date": "2026-11-09",
-        "count": 6
-      },
-      {
-        "date": "2026-11-10",
-        "count": 5
-      },
-      {
-        "date": "2026-11-11",
-        "count": 12
-      },
-      {
-        "date": "2026-11-12",
-        "count": 9
-      },
-      {
-        "date": "2026-11-13",
-        "count": 3
-      },
-      {
-        "date": "2026-11-15",
-        "count": 2
-      },
-      {
-        "date": "2026-11-16",
-        "count": 1
-      },
-      {
-        "date": "2026-11-18",
-        "count": 1
-      },
-      {
-        "date": "2026-11-22",
-        "count": 3
-      },
-      {
-        "date": "2026-11-23",
-        "count": 2
-      },
-      {
-        "date": "2026-11-24",
-        "count": 1
-      },
-      {
-        "date": "2026-11-25",
-        "count": 1
-      },
-      {
-        "date": "2026-11-26",
-        "count": 2
-      },
-      {
-        "date": "2026-11-27",
-        "count": 5
-      },
-      {
-        "date": "2026-11-29",
-        "count": 3
-      },
-      {
-        "date": "2026-11-30",
-        "count": 2
       }
     ],
     "知能": [
@@ -228878,6 +230144,630 @@
       {
         "date": "2026-11-30",
         "count": 6
+      },
+      {
+        "date": "2026-12-01",
+        "count": 3
+      }
+    ],
+    "er": [
+      {
+        "date": "2026-09-01",
+        "count": 4
+      },
+      {
+        "date": "2026-09-02",
+        "count": 6
+      },
+      {
+        "date": "2026-09-03",
+        "count": 3
+      },
+      {
+        "date": "2026-09-04",
+        "count": 4
+      },
+      {
+        "date": "2026-09-05",
+        "count": 4
+      },
+      {
+        "date": "2026-09-06",
+        "count": 6
+      },
+      {
+        "date": "2026-09-07",
+        "count": 3
+      },
+      {
+        "date": "2026-09-08",
+        "count": 1
+      },
+      {
+        "date": "2026-09-09",
+        "count": 9
+      },
+      {
+        "date": "2026-09-10",
+        "count": 7
+      },
+      {
+        "date": "2026-09-11",
+        "count": 2
+      },
+      {
+        "date": "2026-09-12",
+        "count": 5
+      },
+      {
+        "date": "2026-09-13",
+        "count": 10
+      },
+      {
+        "date": "2026-09-14",
+        "count": 6
+      },
+      {
+        "date": "2026-09-16",
+        "count": 1
+      },
+      {
+        "date": "2026-09-17",
+        "count": 4
+      },
+      {
+        "date": "2026-09-18",
+        "count": 5
+      },
+      {
+        "date": "2026-09-19",
+        "count": 8
+      },
+      {
+        "date": "2026-09-20",
+        "count": 9
+      },
+      {
+        "date": "2026-09-21",
+        "count": 2
+      },
+      {
+        "date": "2026-09-22",
+        "count": 1
+      },
+      {
+        "date": "2026-09-23",
+        "count": 1
+      },
+      {
+        "date": "2026-09-24",
+        "count": 3
+      },
+      {
+        "date": "2026-09-25",
+        "count": 3
+      },
+      {
+        "date": "2026-09-26",
+        "count": 1
+      },
+      {
+        "date": "2026-09-28",
+        "count": 11
+      },
+      {
+        "date": "2026-09-29",
+        "count": 3
+      },
+      {
+        "date": "2026-09-30",
+        "count": 2
+      },
+      {
+        "date": "2026-10-03",
+        "count": 4
+      },
+      {
+        "date": "2026-10-05",
+        "count": 1
+      },
+      {
+        "date": "2026-10-06",
+        "count": 2
+      },
+      {
+        "date": "2026-10-07",
+        "count": 1
+      },
+      {
+        "date": "2026-10-08",
+        "count": 1
+      },
+      {
+        "date": "2026-10-09",
+        "count": 5
+      },
+      {
+        "date": "2026-10-10",
+        "count": 4
+      },
+      {
+        "date": "2026-10-11",
+        "count": 1
+      },
+      {
+        "date": "2026-10-12",
+        "count": 2
+      },
+      {
+        "date": "2026-10-13",
+        "count": 1
+      },
+      {
+        "date": "2026-10-14",
+        "count": 4
+      },
+      {
+        "date": "2026-10-15",
+        "count": 3
+      },
+      {
+        "date": "2026-10-16",
+        "count": 2
+      },
+      {
+        "date": "2026-10-19",
+        "count": 3
+      },
+      {
+        "date": "2026-10-20",
+        "count": 7
+      },
+      {
+        "date": "2026-10-21",
+        "count": 10
+      },
+      {
+        "date": "2026-10-22",
+        "count": 2
+      },
+      {
+        "date": "2026-10-23",
+        "count": 2
+      },
+      {
+        "date": "2026-10-24",
+        "count": 1
+      },
+      {
+        "date": "2026-10-25",
+        "count": 2
+      },
+      {
+        "date": "2026-10-26",
+        "count": 3
+      },
+      {
+        "date": "2026-10-28",
+        "count": 3
+      },
+      {
+        "date": "2026-10-29",
+        "count": 1
+      },
+      {
+        "date": "2026-10-30",
+        "count": 1
+      },
+      {
+        "date": "2026-10-31",
+        "count": 1
+      },
+      {
+        "date": "2026-11-02",
+        "count": 4
+      },
+      {
+        "date": "2026-11-03",
+        "count": 2
+      },
+      {
+        "date": "2026-11-04",
+        "count": 1
+      },
+      {
+        "date": "2026-11-05",
+        "count": 3
+      },
+      {
+        "date": "2026-11-07",
+        "count": 1
+      },
+      {
+        "date": "2026-11-08",
+        "count": 4
+      },
+      {
+        "date": "2026-11-09",
+        "count": 1
+      },
+      {
+        "date": "2026-11-10",
+        "count": 5
+      },
+      {
+        "date": "2026-11-11",
+        "count": 10
+      },
+      {
+        "date": "2026-11-12",
+        "count": 1
+      },
+      {
+        "date": "2026-11-13",
+        "count": 1
+      },
+      {
+        "date": "2026-11-14",
+        "count": 1
+      },
+      {
+        "date": "2026-11-15",
+        "count": 5
+      },
+      {
+        "date": "2026-11-17",
+        "count": 3
+      },
+      {
+        "date": "2026-11-19",
+        "count": 1
+      },
+      {
+        "date": "2026-11-20",
+        "count": 4
+      },
+      {
+        "date": "2026-11-21",
+        "count": 2
+      },
+      {
+        "date": "2026-11-22",
+        "count": 3
+      },
+      {
+        "date": "2026-11-23",
+        "count": 2
+      },
+      {
+        "date": "2026-11-24",
+        "count": 7
+      },
+      {
+        "date": "2026-11-25",
+        "count": 8
+      },
+      {
+        "date": "2026-11-26",
+        "count": 5
+      },
+      {
+        "date": "2026-11-27",
+        "count": 1
+      },
+      {
+        "date": "2026-11-28",
+        "count": 2
+      },
+      {
+        "date": "2026-11-29",
+        "count": 9
+      },
+      {
+        "date": "2026-11-30",
+        "count": 5
+      },
+      {
+        "date": "2026-12-01",
+        "count": 1
+      }
+    ],
+    "社長": [
+      {
+        "date": "2026-09-02",
+        "count": 7
+      },
+      {
+        "date": "2026-09-04",
+        "count": 1
+      },
+      {
+        "date": "2026-09-06",
+        "count": 3
+      },
+      {
+        "date": "2026-09-07",
+        "count": 4
+      },
+      {
+        "date": "2026-09-08",
+        "count": 4
+      },
+      {
+        "date": "2026-09-09",
+        "count": 5
+      },
+      {
+        "date": "2026-09-12",
+        "count": 1
+      },
+      {
+        "date": "2026-09-13",
+        "count": 1
+      },
+      {
+        "date": "2026-09-14",
+        "count": 5
+      },
+      {
+        "date": "2026-09-15",
+        "count": 4
+      },
+      {
+        "date": "2026-09-16",
+        "count": 4
+      },
+      {
+        "date": "2026-09-17",
+        "count": 7
+      },
+      {
+        "date": "2026-09-18",
+        "count": 4
+      },
+      {
+        "date": "2026-09-19",
+        "count": 2
+      },
+      {
+        "date": "2026-09-20",
+        "count": 3
+      },
+      {
+        "date": "2026-09-21",
+        "count": 2
+      },
+      {
+        "date": "2026-09-22",
+        "count": 3
+      },
+      {
+        "date": "2026-09-24",
+        "count": 3
+      },
+      {
+        "date": "2026-09-25",
+        "count": 1
+      },
+      {
+        "date": "2026-09-27",
+        "count": 1
+      },
+      {
+        "date": "2026-09-28",
+        "count": 13
+      },
+      {
+        "date": "2026-09-29",
+        "count": 7
+      },
+      {
+        "date": "2026-09-30",
+        "count": 1
+      },
+      {
+        "date": "2026-10-02",
+        "count": 6
+      },
+      {
+        "date": "2026-10-03",
+        "count": 2
+      },
+      {
+        "date": "2026-10-04",
+        "count": 2
+      },
+      {
+        "date": "2026-10-05",
+        "count": 1
+      },
+      {
+        "date": "2026-10-06",
+        "count": 2
+      },
+      {
+        "date": "2026-10-07",
+        "count": 2
+      },
+      {
+        "date": "2026-10-08",
+        "count": 2
+      },
+      {
+        "date": "2026-10-09",
+        "count": 3
+      },
+      {
+        "date": "2026-10-10",
+        "count": 3
+      },
+      {
+        "date": "2026-10-12",
+        "count": 6
+      },
+      {
+        "date": "2026-10-13",
+        "count": 14
+      },
+      {
+        "date": "2026-10-14",
+        "count": 15
+      },
+      {
+        "date": "2026-10-15",
+        "count": 3
+      },
+      {
+        "date": "2026-10-16",
+        "count": 1
+      },
+      {
+        "date": "2026-10-17",
+        "count": 2
+      },
+      {
+        "date": "2026-10-18",
+        "count": 1
+      },
+      {
+        "date": "2026-10-20",
+        "count": 3
+      },
+      {
+        "date": "2026-10-21",
+        "count": 10
+      },
+      {
+        "date": "2026-10-22",
+        "count": 3
+      },
+      {
+        "date": "2026-10-24",
+        "count": 5
+      },
+      {
+        "date": "2026-10-25",
+        "count": 2
+      },
+      {
+        "date": "2026-10-26",
+        "count": 2
+      },
+      {
+        "date": "2026-10-27",
+        "count": 8
+      },
+      {
+        "date": "2026-10-28",
+        "count": 6
+      },
+      {
+        "date": "2026-10-29",
+        "count": 6
+      },
+      {
+        "date": "2026-10-30",
+        "count": 3
+      },
+      {
+        "date": "2026-10-31",
+        "count": 1
+      },
+      {
+        "date": "2026-11-01",
+        "count": 6
+      },
+      {
+        "date": "2026-11-02",
+        "count": 7
+      },
+      {
+        "date": "2026-11-03",
+        "count": 2
+      },
+      {
+        "date": "2026-11-04",
+        "count": 3
+      },
+      {
+        "date": "2026-11-06",
+        "count": 3
+      },
+      {
+        "date": "2026-11-07",
+        "count": 1
+      },
+      {
+        "date": "2026-11-08",
+        "count": 2
+      },
+      {
+        "date": "2026-11-09",
+        "count": 6
+      },
+      {
+        "date": "2026-11-10",
+        "count": 5
+      },
+      {
+        "date": "2026-11-11",
+        "count": 12
+      },
+      {
+        "date": "2026-11-12",
+        "count": 9
+      },
+      {
+        "date": "2026-11-13",
+        "count": 3
+      },
+      {
+        "date": "2026-11-15",
+        "count": 2
+      },
+      {
+        "date": "2026-11-16",
+        "count": 1
+      },
+      {
+        "date": "2026-11-18",
+        "count": 1
+      },
+      {
+        "date": "2026-11-22",
+        "count": 3
+      },
+      {
+        "date": "2026-11-23",
+        "count": 2
+      },
+      {
+        "date": "2026-11-24",
+        "count": 1
+      },
+      {
+        "date": "2026-11-25",
+        "count": 1
+      },
+      {
+        "date": "2026-11-26",
+        "count": 2
+      },
+      {
+        "date": "2026-11-27",
+        "count": 5
+      },
+      {
+        "date": "2026-11-29",
+        "count": 3
+      },
+      {
+        "date": "2026-11-30",
+        "count": 2
+      },
+      {
+        "date": "2026-12-01",
+        "count": 1
       }
     ],
     "時代": [
@@ -229212,6 +231102,10 @@
       {
         "date": "2026-11-30",
         "count": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 9
       }
     ],
     "企業": [
@@ -229538,6 +231432,10 @@
       {
         "date": "2026-11-30",
         "count": 3
+      },
+      {
+        "date": "2026-12-01",
+        "count": 1
       }
     ],
     "レベル": [
@@ -230206,6 +232104,10 @@
       {
         "date": "2026-11-30",
         "count": 2
+      },
+      {
+        "date": "2026-12-01",
+        "count": 2
       }
     ],
     "人生": [
@@ -230516,6 +232418,10 @@
       {
         "date": "2026-11-30",
         "count": 2
+      },
+      {
+        "date": "2026-12-01",
+        "count": 1
       }
     ],
     "必要": [
@@ -230842,6 +232748,10 @@
       {
         "date": "2026-11-30",
         "count": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 2
       }
     ],
     "モデル": [
@@ -231722,6 +233632,10 @@
       {
         "date": "2026-11-30",
         "count": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 1
       }
     ],
     "料金": [
@@ -231864,6 +233778,260 @@
       {
         "date": "2026-11-29",
         "count": 7
+      }
+    ],
+    "東大": [
+      {
+        "date": "2026-09-03",
+        "count": 6
+      },
+      {
+        "date": "2026-09-04",
+        "count": 2
+      },
+      {
+        "date": "2026-09-05",
+        "count": 3
+      },
+      {
+        "date": "2026-09-06",
+        "count": 10
+      },
+      {
+        "date": "2026-09-07",
+        "count": 4
+      },
+      {
+        "date": "2026-09-08",
+        "count": 3
+      },
+      {
+        "date": "2026-09-09",
+        "count": 2
+      },
+      {
+        "date": "2026-09-10",
+        "count": 1
+      },
+      {
+        "date": "2026-09-11",
+        "count": 2
+      },
+      {
+        "date": "2026-09-12",
+        "count": 1
+      },
+      {
+        "date": "2026-09-15",
+        "count": 5
+      },
+      {
+        "date": "2026-09-16",
+        "count": 2
+      },
+      {
+        "date": "2026-09-17",
+        "count": 2
+      },
+      {
+        "date": "2026-09-18",
+        "count": 1
+      },
+      {
+        "date": "2026-09-19",
+        "count": 1
+      },
+      {
+        "date": "2026-09-20",
+        "count": 1
+      },
+      {
+        "date": "2026-09-21",
+        "count": 1
+      },
+      {
+        "date": "2026-09-22",
+        "count": 1
+      },
+      {
+        "date": "2026-09-23",
+        "count": 1
+      },
+      {
+        "date": "2026-09-24",
+        "count": 3
+      },
+      {
+        "date": "2026-09-25",
+        "count": 2
+      },
+      {
+        "date": "2026-09-26",
+        "count": 3
+      },
+      {
+        "date": "2026-09-27",
+        "count": 1
+      },
+      {
+        "date": "2026-09-28",
+        "count": 2
+      },
+      {
+        "date": "2026-09-29",
+        "count": 3
+      },
+      {
+        "date": "2026-09-30",
+        "count": 2
+      },
+      {
+        "date": "2026-10-01",
+        "count": 8
+      },
+      {
+        "date": "2026-10-02",
+        "count": 2
+      },
+      {
+        "date": "2026-10-03",
+        "count": 2
+      },
+      {
+        "date": "2026-10-04",
+        "count": 3
+      },
+      {
+        "date": "2026-10-07",
+        "count": 1
+      },
+      {
+        "date": "2026-10-08",
+        "count": 5
+      },
+      {
+        "date": "2026-10-11",
+        "count": 4
+      },
+      {
+        "date": "2026-10-12",
+        "count": 1
+      },
+      {
+        "date": "2026-10-15",
+        "count": 1
+      },
+      {
+        "date": "2026-10-16",
+        "count": 3
+      },
+      {
+        "date": "2026-10-18",
+        "count": 4
+      },
+      {
+        "date": "2026-10-19",
+        "count": 4
+      },
+      {
+        "date": "2026-10-20",
+        "count": 1
+      },
+      {
+        "date": "2026-10-21",
+        "count": 3
+      },
+      {
+        "date": "2026-10-24",
+        "count": 3
+      },
+      {
+        "date": "2026-10-25",
+        "count": 1
+      },
+      {
+        "date": "2026-11-01",
+        "count": 2
+      },
+      {
+        "date": "2026-11-02",
+        "count": 12
+      },
+      {
+        "date": "2026-11-03",
+        "count": 1
+      },
+      {
+        "date": "2026-11-05",
+        "count": 3
+      },
+      {
+        "date": "2026-11-07",
+        "count": 5
+      },
+      {
+        "date": "2026-11-08",
+        "count": 1
+      },
+      {
+        "date": "2026-11-09",
+        "count": 2
+      },
+      {
+        "date": "2026-11-10",
+        "count": 1
+      },
+      {
+        "date": "2026-11-13",
+        "count": 3
+      },
+      {
+        "date": "2026-11-14",
+        "count": 1
+      },
+      {
+        "date": "2026-11-15",
+        "count": 4
+      },
+      {
+        "date": "2026-11-16",
+        "count": 3
+      },
+      {
+        "date": "2026-11-17",
+        "count": 6
+      },
+      {
+        "date": "2026-11-18",
+        "count": 1
+      },
+      {
+        "date": "2026-11-19",
+        "count": 1
+      },
+      {
+        "date": "2026-11-21",
+        "count": 2
+      },
+      {
+        "date": "2026-11-23",
+        "count": 1
+      },
+      {
+        "date": "2026-11-24",
+        "count": 6
+      },
+      {
+        "date": "2026-11-27",
+        "count": 15
+      },
+      {
+        "date": "2026-11-30",
+        "count": 5
+      },
+      {
+        "date": "2026-12-01",
+        "count": 1
       }
     ],
     "tkndks": [
@@ -232122,256 +234290,6 @@
       {
         "date": "2026-11-30",
         "count": 4
-      }
-    ],
-    "東大": [
-      {
-        "date": "2026-09-03",
-        "count": 6
-      },
-      {
-        "date": "2026-09-04",
-        "count": 2
-      },
-      {
-        "date": "2026-09-05",
-        "count": 3
-      },
-      {
-        "date": "2026-09-06",
-        "count": 10
-      },
-      {
-        "date": "2026-09-07",
-        "count": 4
-      },
-      {
-        "date": "2026-09-08",
-        "count": 3
-      },
-      {
-        "date": "2026-09-09",
-        "count": 2
-      },
-      {
-        "date": "2026-09-10",
-        "count": 1
-      },
-      {
-        "date": "2026-09-11",
-        "count": 2
-      },
-      {
-        "date": "2026-09-12",
-        "count": 1
-      },
-      {
-        "date": "2026-09-15",
-        "count": 5
-      },
-      {
-        "date": "2026-09-16",
-        "count": 2
-      },
-      {
-        "date": "2026-09-17",
-        "count": 2
-      },
-      {
-        "date": "2026-09-18",
-        "count": 1
-      },
-      {
-        "date": "2026-09-19",
-        "count": 1
-      },
-      {
-        "date": "2026-09-20",
-        "count": 1
-      },
-      {
-        "date": "2026-09-21",
-        "count": 1
-      },
-      {
-        "date": "2026-09-22",
-        "count": 1
-      },
-      {
-        "date": "2026-09-23",
-        "count": 1
-      },
-      {
-        "date": "2026-09-24",
-        "count": 3
-      },
-      {
-        "date": "2026-09-25",
-        "count": 2
-      },
-      {
-        "date": "2026-09-26",
-        "count": 3
-      },
-      {
-        "date": "2026-09-27",
-        "count": 1
-      },
-      {
-        "date": "2026-09-28",
-        "count": 2
-      },
-      {
-        "date": "2026-09-29",
-        "count": 3
-      },
-      {
-        "date": "2026-09-30",
-        "count": 2
-      },
-      {
-        "date": "2026-10-01",
-        "count": 8
-      },
-      {
-        "date": "2026-10-02",
-        "count": 2
-      },
-      {
-        "date": "2026-10-03",
-        "count": 2
-      },
-      {
-        "date": "2026-10-04",
-        "count": 3
-      },
-      {
-        "date": "2026-10-07",
-        "count": 1
-      },
-      {
-        "date": "2026-10-08",
-        "count": 5
-      },
-      {
-        "date": "2026-10-11",
-        "count": 4
-      },
-      {
-        "date": "2026-10-12",
-        "count": 1
-      },
-      {
-        "date": "2026-10-15",
-        "count": 1
-      },
-      {
-        "date": "2026-10-16",
-        "count": 3
-      },
-      {
-        "date": "2026-10-18",
-        "count": 4
-      },
-      {
-        "date": "2026-10-19",
-        "count": 4
-      },
-      {
-        "date": "2026-10-20",
-        "count": 1
-      },
-      {
-        "date": "2026-10-21",
-        "count": 3
-      },
-      {
-        "date": "2026-10-24",
-        "count": 3
-      },
-      {
-        "date": "2026-10-25",
-        "count": 1
-      },
-      {
-        "date": "2026-11-01",
-        "count": 2
-      },
-      {
-        "date": "2026-11-02",
-        "count": 12
-      },
-      {
-        "date": "2026-11-03",
-        "count": 1
-      },
-      {
-        "date": "2026-11-05",
-        "count": 3
-      },
-      {
-        "date": "2026-11-07",
-        "count": 5
-      },
-      {
-        "date": "2026-11-08",
-        "count": 1
-      },
-      {
-        "date": "2026-11-09",
-        "count": 2
-      },
-      {
-        "date": "2026-11-10",
-        "count": 1
-      },
-      {
-        "date": "2026-11-13",
-        "count": 3
-      },
-      {
-        "date": "2026-11-14",
-        "count": 1
-      },
-      {
-        "date": "2026-11-15",
-        "count": 4
-      },
-      {
-        "date": "2026-11-16",
-        "count": 3
-      },
-      {
-        "date": "2026-11-17",
-        "count": 6
-      },
-      {
-        "date": "2026-11-18",
-        "count": 1
-      },
-      {
-        "date": "2026-11-19",
-        "count": 1
-      },
-      {
-        "date": "2026-11-21",
-        "count": 2
-      },
-      {
-        "date": "2026-11-23",
-        "count": 1
-      },
-      {
-        "date": "2026-11-24",
-        "count": 6
-      },
-      {
-        "date": "2026-11-27",
-        "count": 15
-      },
-      {
-        "date": "2026-11-30",
-        "count": 5
       }
     ],
     "社会": [
@@ -232952,6 +234870,10 @@
       {
         "date": "2026-11-30",
         "count": 4
+      },
+      {
+        "date": "2026-12-01",
+        "count": 2
       }
     ]
   }
